@@ -16,3 +16,13 @@
 | - **Strengths and Interests:** |
 |   - **Strengths:** Comprehensive Azure knowledge, problem-solving skills, and proficiency in automation and security practices. |
 |   - **Interests:** Passionate about staying updated with the latest Azure technologies and certifications, and collaborating with cross-functional teams to deliver innovative cloud solutions. Interested in DevOps practices, data management, hybrid cloud solutions, and Azure governance and compliance.|
+|------------------------------|
+| **Developer Name : Vani Battu** |
+| - **Username:** [Vani2002Battu](https://github.com/Battu2002Vani) |
+| - **Strengths and Interests:** |
+|   - **strengths** :Frontend Development: Proficient in HTML, CSS, and JavaScript for building user interfaces.
+User Experience Design: Skilled in creating intuitive and engaging UI designs for user interaction.
+Responsive,designing websites that adapt seamlessly to various screen sizes and devices.|
+|   - **Interests** : Passionate about leveraging technology to enhance learning outcomes and experiences.
+Commitment to continuous learning and self-improvement, both personally and professionally.
+Enthusiasm for contributing to open-source projects and collaborating with the developer community.|
