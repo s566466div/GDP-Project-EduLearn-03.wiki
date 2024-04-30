@@ -12,7 +12,7 @@
 |   - **strengths** : Expertise in both automated and manual testing to guarantee the dependability and quality of software.|
 |   - **Interests** : Intrested to automate various test cases in order to boost the productivity and dependability of testing operations.|
 | **Developer Name : Srilatha Yadala** |
-| - **Username:** [s564106](https://github.com/s564106) |
+| - **Username:** [S566646](https://github.com/S566646) |
 | - **Strengths and Interests:** |
 |   - **Strengths:** Comprehensive Azure knowledge, problem-solving skills, and proficiency in automation and security practices. |
 |   - **Interests:** Passionate about staying updated with the latest Azure technologies and certifications, and collaborating with cross-functional teams to deliver innovative cloud solutions. Interested in DevOps practices, data management, hybrid cloud solutions, and Azure governance and compliance.|
