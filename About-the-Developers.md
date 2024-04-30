@@ -1,4 +1,13 @@
-| Developer Name          | Divya Bathala                                                                                             | Partha Sarathy Boda                                                                                       |
-|-------------------------|-----------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------|
-| Username                | [s566466div](https://github.com/s566466div)                                                                | [S564200](https://github.com/S564200)                                                                     |
-| Strengths and Interests| - The ability to plan, organise, and coordinate project operations in order to guarantee effective outcomes and on-time delivery is known as project planning and coordination. Understanding of DevOps concepts and procedures, such as infrastructure as code, continuous integration, and continuous deployment, to promote cooperation between development and operations teams. Interested to learn about several approaches to improve project workflows, such as Agile, Lean, or Waterfall. An interest in improving application security posture by automating and utilising tools to incorporate security controls and best practices into the software development lifecycle. | - Expertise in both automated and manual testing to guarantee the dependability and quality of software. Interested to automate various test cases in order to boost the productivity and dependability of testing operations. |
+| About the Developers          |
+|------------------------------|
+| **Developer Name : Divya Bathala** |
+| - **Username:** [s566466div](https://github.com/s566466div) |
+| - **Strengths and Interests:** |
+|   - **strengths** : The ability to plan, organise, and coordinate project operations in order to guarantee effective outcomes and on-time delivery is known as project planning and coordination. Understanding of DevOps concepts and procedures, such as infrastructure as code, continuous integration, and continuous deployment, to promote cooperation between development and operations teams |
+|   - **Interests** : Interested to learn about several approaches to improve project workflows, such as Agile, Lean, or Waterfall.An interest in improving application security posture by automating and utilising tools to incorporate security controls and best practices into the software development lifecycle|
+|------------------------------|
+| **Developer Name : Partha Sarathy Boda** |
+| - **Username:** [S564200](https://github.com/S564200) |
+| - **Strengths and Interests:** |
+|   - **strengths** : Expertise in both automated and manual testing to guarantee the dependability and quality of software.|
+|   - **Interests** : Intrested to automate various test cases in order to boost the productivity and dependability of testing operations.|
