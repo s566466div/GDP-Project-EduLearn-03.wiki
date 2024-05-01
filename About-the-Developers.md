@@ -28,7 +28,7 @@ Commitment to continuous learning and self-improvement, both personally and prof
 Enthusiasm for contributing to open-source projects and collaborating with the developer community.|
 |------------------------------|
 | **Developer Name :Gundala,Lakshmi Manasa** |
-| - **Username:** [mansa-97](https://github.com/mansa-97) |
+| - **Username:** [LakshmiManasaGundala](https://github.com/mansa-97) |
 | - **Strengths and Interests:** |
 |   - **strengths** : Backend Development: Skill in Spring Boot and Java to create scalable and reliable backend systems that manage logic and data. The ability to store and retrieve course materials and user data efficiently requires knowledge of SQL databases like PostgreSQL or MySQL. |
 |   - **Interests** :Data Security: Interested in putting Spring Security's security capabilities into practice to safeguard user information and thwart unwanted access.Scalability and Performance Optimisation: Interested in ensuring smooth learning experiences through the optimisation of Spring Boot apps for scalability and performance.|
