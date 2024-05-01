@@ -7,7 +7,7 @@
 |   - **Interests** : Interested to learn about several approaches to improve project workflows, such as Agile, Lean, or Waterfall.An interest in improving application security posture by automating and utilising tools to incorporate security controls and best practices into the software development lifecycle|
 |------------------------------|
 | **Developer Name : Partha Sarathy Boda** |
-| - **Username:** [S564200](https://github.com/S564200) |
+| - **Username:** [Partha Sarathy Boda](https://github.com/S564200) |
 | - **Strengths and Interests:** |
 |   - **strengths** : Expertise in both automated and manual testing to guarantee the dependability and quality of software.|
 |   - **Interests** : Intrested to automate various test cases in order to boost the productivity and dependability of testing operations.|
