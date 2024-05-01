@@ -1,4 +1,3 @@
-## Client Meeting Minutes I ##
 
 **1. Who was present** <br>
 **Client**<br>
