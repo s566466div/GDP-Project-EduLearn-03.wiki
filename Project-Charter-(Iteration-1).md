@@ -9,25 +9,7 @@ EduLearn's ability to address the problems encountered by online learning platfo
 **4. Reliable Video Streaming:** Clients are guaranteed uninterrupted delivery of high-quality lecture content via EduLearn's performance optimization for video streaming. This dependability removes worries about buffering delays or technical problems, freeing up teachers to concentrate on teaching interesting and educational classes.<br>
 **5. Assurance of Data Security and Privacy:** EduLearn's strong security protocols give customers confidence that private information and sensitive data are protected. EduLearn maintains regulatory compliance and fosters user confidence by protecting user information and academic records, which improves platform satisfaction overall.<br>
 ## Functional Requirements <br>
-Here is a quick summary of the features that EduLearn must include, according to the description that was given:<br>
-**1.Course Browsing and Enrollment:**<br>
-Users can peruse and sign up for courses in a range of areas and topics.<br>
-There is access to reading lists, video lectures, and other course materials.<br>
-**2. Interface Requirements:**<br>
-User-friendly course catalog with search and filtering options.
-Ability to browse courses across various subjects and disciplines.
-Seamless enrollment process for users to join desired courses.
-**3. Server Backend:**<br>
-Set up methods for instructor and student authorization and authentication.<br>
-Provide features for the archiving and retrieval of assignments, user progress information, and course materials.<br>
-Provide lecture videos by integrating with streaming video services.<br>
-**4. Security Procedures:**<br>
-Make sure that personal data is protected and user authentication is secure.<br>
-Implement encryption for academic records and sensitive user data.<br>
-Offer defense against unwanted access to the course materials.<br>
-Database management: For effective data storage and retrieval, use either SQL or NoSQL databases.<br>
-**5.Tools for Assessment:**<br>
-Assist students in finishing tasks and tests to gauge their progress in learning.<br>
-
-
-
+**1.Course Browsing and Enrollment:**Users can view a catalog of courses sorted by subjects and disciplines. They can enroll in courses of their choice with a simple enrollment process.
+**2.Access Course Materials:**Users have access to video lectures, reading materials, and other course content relevant to enrolled courses. Course materials are organized and easily accessible within the platform.
+**3.Seamless Video Streaming:**Measures are taken to minimize buffering and latency issues, providing users with a seamless viewing experience.
+**4.Complete Quizzes and Assignments:**Users can complete quizzes and assignments provided within each course to assess their learning progress.
