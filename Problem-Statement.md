@@ -5,7 +5,7 @@ Online learning platforms are now essential resources for teachers and students 
 
 **Problem Statement**<br>
 
-Present generation online learning platforms exhibit numerous inefficiencies across functionalities, resulting in less effectiveness and user satisfaction.  Below are the brief explanation of issues encountering in today's digital era:
+Present generation online learning platforms exhibit numerous inefficiencies across functionalities, resulting in less effectiveness and user satisfaction. Especially when coming to the learning platforms it is important to focus on the drawbacks which effect the functioning and optimal output of the application. Identifying and providing the solutions for the encountered issues is the primary motive. Below are the brief explanation of issues encountering in today's digital era:
 
 
 
