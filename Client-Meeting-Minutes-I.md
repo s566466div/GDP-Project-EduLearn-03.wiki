@@ -24,7 +24,8 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;SQL(answer given by parthasarathy Boda)<br>
 &nbsp;&nbsp;&nbsp;-To give access to different content based on their student and faculty roles.(answer given by Lakshmi Manasa Gundala)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;To add Accommodation and event features.(answer given by Srilatha Yadala)<br>
-&nbsp;&nbsp;&nbsp;-You can add extra functionalities but you will not be graded or given budget for those functionalities.You should mainly focus on <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;given requirements.(answer given by Client)<br>
+&nbsp;&nbsp;&nbsp;-You can add extra functionalities but you will not be graded or given budget for those functionalities.You should mainly 
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;focus on given requirements.(answer given by Client)<br>
 **Action items: what have you decided you will show the client in your next meeting**<br>
 -We have decided to show the problem statement for Edulearn Project by next meeting.<br>
 **When is the next meeting (no more than two weeks away)**<br>
