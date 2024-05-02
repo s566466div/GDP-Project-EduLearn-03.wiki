@@ -7,8 +7,6 @@
 | **Project Charter (Iteration 1):** [Project Charter (Iteration 1) Page](https://github.com/s566466div/GDP-Project-EduLearn-03/wiki/Project-Charter) |
 
 
-https://github.com/s566466div/GDP-Project-EduLearn-03/wiki/Project-Charter
-
 
 
 
