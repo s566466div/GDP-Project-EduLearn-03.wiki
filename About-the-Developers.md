@@ -1,7 +1,7 @@
 | About the Developers          |
 |------------------------------|
 | **Developer Name : Divya Bathala** |
-| - **Username:** [s566466div](https://github.com/s566466div) |
+| - **Username:** [Divya Bathala](https://github.com/s566466div) |
 | - **Strengths and Interests:** |
 |   - **strengths** : The ability to plan, organise, and coordinate project operations in order to guarantee effective outcomes and on-time delivery is known as project planning and coordination. Understanding of DevOps concepts and procedures, such as infrastructure as code, continuous integration, and continuous deployment, to promote cooperation between development and operations teams |
 |   - **Interests** : Interested to learn about several approaches to improve project workflows, such as Agile, Lean, or Waterfall.An interest in improving application security posture by automating and utilising tools to incorporate security controls and best practices into the software development lifecycle|
@@ -12,13 +12,13 @@
 |   - **strengths** : Expertise in both automated and manual testing to guarantee the dependability and quality of software.|
 |   - **Interests** : Intrested to automate various test cases in order to boost the productivity and dependability of testing operations.|
 | **Developer Name : Srilatha Yadala** |
-| - **Username:** [S566646](https://github.com/S566646) |
+| - **Username:** [Srilatha Yadala](https://github.com/S566646) |
 | - **Strengths and Interests:** |
 |   - **Strengths:** Comprehensive Azure knowledge, problem-solving skills, and proficiency in automation and security practices. |
 |   - **Interests:** Passionate about staying updated with the latest Azure technologies and certifications, and collaborating with cross-functional teams to deliver innovative cloud solutions. Interested in DevOps practices, data management, hybrid cloud solutions, and Azure governance and compliance.|
 |------------------------------|
 | **Developer Name : Vani Battu** |
-| - **Username:** [Vani2002Battu](https://github.com/Battu2002Vani) |
+| - **Username:** [Vani Battu](https://github.com/Battu2002Vani) |
 | - **Strengths and Interests:** |
 |   - **strengths** :Frontend Development: Proficient in HTML, CSS, and JavaScript for building user interfaces.
 User Experience Design: Skilled in creating intuitive and engaging UI designs for user interaction.
