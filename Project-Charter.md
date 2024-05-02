@@ -1,1 +1,2 @@
-## Brief summary of the problem (shorter than your problem statement)
+## Brief summary of the problem (shorter than your problem statement)<br>
+Online education platforms face several challenges that affect their efficiency and user satisfaction. Some include difficulties in finding courses, accessing class materials, consistent and optimal assessment methods, streaming videos of the classes, navigating interfaces, storing and retrieving data efficiently, ensuring portability, tracking progress in a timely manner, and providing security ,privacy to the student data .
