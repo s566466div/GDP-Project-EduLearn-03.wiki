@@ -11,7 +11,7 @@ Present generation online learning platforms exhibit numerous inefficiencies acr
 
 **1. Limited Search and Filtering Options in Course Catalog:** Due to insufficient search and filtering capabilities, users have difficulty finding and enrolling in courses, which discourages exploration and the discovery of new content.
 
-**2. Inconsistent Access to Course Materials:** When necessary resources, such as reading materials and video lectures, are not always available, users' learning processes are disrupted, which affects how their studies progress.
+**2. Inconsistent Access to Course Materials:** When necessary resources, such as reading materials and video lectures, are not always available, user's learning processes are disrupted, which affects how their studies progress.
 
 **3. Inconsistent Assessment Results:** User perceptions of their own performance and progress are impacted by inconsistent assessment outcomes, which make it difficult for users to complete quizzes and homework appropriately.
 
