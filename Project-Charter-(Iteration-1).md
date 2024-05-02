@@ -27,8 +27,6 @@ Offer defense against unwanted access to the course materials.<br>
 Database management: For effective data storage and retrieval, use either SQL or NoSQL databases.<br>
 **5.Tools for Assessment:**<br>
 Assist students in finishing tasks and tests to gauge their progress in learning.<br>
-**6. Device Compatibility:**<br>
-EduLearn is designed to function seamlessly across a wide range of devices, including desktops, laptops, tablets, and smartphones.<br>
-The platform's responsive design ensures that user interfaces adapt fluidly to different screen sizes and resolutions, maintaining usability across devices.<br>
+
 
 
