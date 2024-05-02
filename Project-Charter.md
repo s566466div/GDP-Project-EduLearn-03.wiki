@@ -1,6 +1,6 @@
 ## Problem<br>
 Online education platforms face several challenges that affect their efficiency and user satisfaction. Some include difficulties in finding courses, accessing class materials, consistent and optimal assessment methods, streaming videos of the classes, navigating interfaces, storing and retrieving data efficiently, ensuring portability, tracking progress in a timely manner, and providing security ,privacy to the student data.
-## Motivation for solving the problem (how will this improve the client's workflow?)<br>
+## Motivation<br>
 EduLearn's ability to address the problems encountered by online learning platforms directly improves the client's workflow in a number of significant ways, which eventually raises productivity, effectiveness, and user satisfaction:
 
 **1. Streamlined Course Discovery:** EduLearn helps customers save time and money by streamlining the course search process with an extensive catalog and powerful search tools. Clients can concentrate more on their primary responsibilities instead of sifting through long lists of courses when they have faster access to pertinent content.<br>
@@ -8,5 +8,5 @@ EduLearn's ability to address the problems encountered by online learning platfo
 **3. Improved Assessment Procedures:** EduLearn's consistent and best-practice assessment techniques enable clients to assess student growth and comprehension more skillfully. This facilitates the grading procedure and offers useful information about student performance, allowing teachers to modify their methods of instruction.<br>
 **4. Reliable Video Streaming:** Clients are guaranteed uninterrupted delivery of high-quality lecture content via EduLearn's performance optimization for video streaming. This dependability removes worries about buffering delays or technical problems, freeing up teachers to concentrate on teaching interesting and educational classes.<br>
 **5. Assurance of Data Security and Privacy:** EduLearn's strong security protocols give customers confidence that private information and sensitive data are protected. EduLearn maintains regulatory compliance and fosters user confidence by protecting user information and academic records, which improves platform satisfaction overall.<br>
-## A brief rundown of the required functionality (or a link to your functional requirements document)<br>
+## Functionality (or a link to your functional requirements document)<br>
 
