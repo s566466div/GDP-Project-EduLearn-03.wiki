@@ -10,5 +10,7 @@ EduLearn's ability to address the problems encountered by online learning platfo
 **5. Assurance of Data Security and Privacy:** EduLearn's strong security protocols give customers confidence that private information and sensitive data are protected. EduLearn maintains regulatory compliance and fosters user confidence by protecting user information and academic records, which improves platform satisfaction overall.<br>
 ## Functionality (or a link to your functional requirements document)<br>
 
-https://github.com/s566466div/GDP-Project-EduLearn-03/wiki/Functional-Requirements-List-(Iteration-1)
+**Functional-Requirements (Iteration 1):** [Functional-Requirements (Iteration 1) Page](https://github.com/s566466div/GDP-Project-EduLearn-03/wiki/Functional-Requirements-List-(Iteration-1))
+
+
 
