@@ -10,12 +10,13 @@ EduLearn's ability to address the problems encountered by online learning platfo
 **5. Assurance of Data Security and Privacy:** EduLearn's strong security protocols give customers confidence that private information and sensitive data are protected. EduLearn maintains regulatory compliance and fosters user confidence by protecting user information and academic records, which improves platform satisfaction overall.<br>
 ## Functional Requirements <br>
 Here is a quick summary of the features that EduLearn must include, according to the description that was given:<br>
-**1. Management of Courses:**<br>
+**1.Course Browsing and Enrollment:**<br>
 Users can peruse and sign up for courses in a range of areas and topics.<br>
 There is access to reading lists, video lectures, and other course materials.<br>
 **2. Interface Requirements:**<br>
-To facilitate easy course discovery, implement a course catalog with search and filtering features.<br>
-Create a dashboard for the course that shows the assignments, quizzes, and lecture videos.<br>
+User-friendly course catalog with search and filtering options.
+Ability to browse courses across various subjects and disciplines.
+Seamless enrollment process for users to join desired courses.
 **3. Server Backend:**<br>
 Set up methods for instructor and student authorization and authentication.<br>
 Provide features for the archiving and retrieval of assignments, user progress information, and course materials.<br>
