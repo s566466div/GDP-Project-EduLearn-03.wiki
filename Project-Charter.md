@@ -8,7 +8,7 @@ EduLearn's ability to address the problems encountered by online learning platfo
 **3. Improved Assessment Procedures:** EduLearn's consistent and best-practice assessment techniques enable clients to assess student growth and comprehension more skillfully. This facilitates the grading procedure and offers useful information about student performance, allowing teachers to modify their methods of instruction.<br>
 **4. Reliable Video Streaming:** Clients are guaranteed uninterrupted delivery of high-quality lecture content via EduLearn's performance optimization for video streaming. This dependability removes worries about buffering delays or technical problems, freeing up teachers to concentrate on teaching interesting and educational classes.<br>
 **5. Assurance of Data Security and Privacy:** EduLearn's strong security protocols give customers confidence that private information and sensitive data are protected. EduLearn maintains regulatory compliance and fosters user confidence by protecting user information and academic records, which improves platform satisfaction overall.<br>
-## Functionality (or a link to your functional requirements document)<br>
+## Functional Requirements <br>
 
 
 
