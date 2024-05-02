@@ -9,7 +9,7 @@ EduLearn's ability to address the problems encountered by online learning platfo
 **4. Reliable Video Streaming:** Clients are guaranteed uninterrupted delivery of high-quality lecture content via EduLearn's performance optimization for video streaming. This dependability removes worries about buffering delays or technical problems, freeing up teachers to concentrate on teaching interesting and educational classes.<br>
 **5. Assurance of Data Security and Privacy:** EduLearn's strong security protocols give customers confidence that private information and sensitive data are protected. EduLearn maintains regulatory compliance and fosters user confidence by protecting user information and academic records, which improves platform satisfaction overall.<br>
 ## Functional Requirements <br>
-**1.Course Browsing and Enrollment:**Users can view a catalog of courses sorted by subjects and disciplines. They can enroll in courses of their choice with a simple enrollment process.
-**2.Access Course Materials:**Users have access to video lectures, reading materials, and other course content relevant to enrolled courses. Course materials are organized and easily accessible within the platform.
-**3.Seamless Video Streaming:**Measures are taken to minimize buffering and latency issues, providing users with a seamless viewing experience.
-**4.Complete Quizzes and Assignments:**Users can complete quizzes and assignments provided within each course to assess their learning progress.
+**1.Course Browsing and Enrollment:**Users can view a catalog of courses sorted by subjects and disciplines. They can enroll in courses of their choice <br>with a simple enrollment process.<br>
+**2.Access Course Materials:**Users have access to video lectures, reading materials, and other course content relevant to enrolled courses. Course <br>materials are organized and easily accessible within the platform.<br>
+**3.Seamless Video Streaming:**Measures are taken to minimize buffering and latency issues, providing users with a seamless viewing experience.<br>
+**4.Complete Quizzes and Assignments:**Users can complete quizzes and assignments provided within each course to assess their learning progress.<br>
