@@ -4,6 +4,10 @@
 | **About the Developers:** [Wiki Page](https://github.com/s566466div/GDP-Project-EduLearn-03/wiki/About-the-Developers) |
 | **Problem Statement:** [Problem Statement Page](https://github.com/s566466div/GDP-Project-EduLearn-03/wiki/Problem-Statement) |
 | **Client Meeting Minutes I:** [Client Meeting Minutes I Page](https://github.com/s566466div/GDP-Project-EduLearn-03/wiki/Client-Meeting-Minutes-I) |
+| **Project Charter (Iteration 1):** [Project Charter (Iteration 1) Page](https://github.com/s566466div/GDP-Project-EduLearn-03/wiki/Project-Charter) |
+
+
+https://github.com/s566466div/GDP-Project-EduLearn-03/wiki/Project-Charter
 
 
 
