@@ -9,7 +9,7 @@ EduLearn's ability to address the problems encountered by online learning platfo
 **4. Reliable Video Streaming:** Clients are guaranteed uninterrupted delivery of high-quality lecture content via EduLearn's performance optimization for video streaming. This dependability removes worries about buffering delays or technical problems, freeing up teachers to concentrate on teaching interesting and educational classes.<br>
 **5. Assurance of Data Security and Privacy:** EduLearn's strong security protocols give customers confidence that private information and sensitive data are protected. EduLearn maintains regulatory compliance and fosters user confidence by protecting user information and academic records, which improves platform satisfaction overall.<br>
 ## Functional Requirements <br>
-| **Functional-Requirements:** [Functional-Requirements Page](https://github.com/s566466div/GDP-Project-EduLearn-03/wiki/Functional-Requirements-List-(Iteration-1)) |
+| **Functional-Requirements:** [Functional-Requirements Page](https://github.com/s566466div/GDP-Project-EduLearn-03/wiki/Functional-Requirements-List-(Iteration-1)) |<br>
 **1.User Registration and Authentication:** Users should be able to create accounts and log in securely. <br>
 **2.Course Browsing and Enrollment:** Users can view a catalog of courses sorted by subjects and disciplines. They can enroll in 
 <br>courses of their choice with a simple enrollment process.<br>
