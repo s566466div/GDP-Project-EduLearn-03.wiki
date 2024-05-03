@@ -1,4 +1,3 @@
-## Functional Requirements List (Iteration 1)
 # Project Title: EduLearn
 
 ## Functional Requirements:
