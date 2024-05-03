@@ -2,44 +2,23 @@
 
 ## Functional Requirements:
 
-### The system SHALL:
-
-1. Provide a course catalog where users can browse and enroll in courses across various subjects and disciplines.
-2. Grant access to video lectures, reading materials, and other course content upon enrollment.
-3. Allow users to complete quizzes and assignments to assess their learning progress.
-4. Ensure high availability and uptime to provide uninterrupted learning experiences for users.
-5. Optimize performance to ensure seamless video streaming and content delivery.
-6. Ensure compatibility with different devices and screen sizes for a user-friendly experience.
-7. Authenticate and authorize users, both students, and instructors, for accessing the platform.
-8. Store and retrieve course materials, assignments, and user progress data securely.
-9. Integrate with video streaming services to host lecture videos effectively.
-10. Provide a course dashboard for each enrolled course, displaying lecture videos, assignments, and quizzes.
-11. Implement a progress tracker that shows completed and pending tasks for users.
-12. Secure user authentication and protect personal data in compliance with privacy regulations.
-13. Encrypt sensitive user information and academic records to safeguard confidentiality.
-14. Protect against unauthorized access to course materials through robust access controls.
-15. Not store passwords in plain text in the database for enhanced security.
-
-## Interface Requirements:
-
+### The system MUST:
+1.Provide user registration functionality allowing users to create accounts securely.<br>
+2.Authenticate users securely during login processes.<br>
+3.Offer a course catalog featuring various subjects and disciplines.<br>
+4.Enable users to enroll in courses with a simple enrollment process.<br>
+5.Grant enrolled users access to all course materials including video lectures, reading materials, assignments, and quizzes.<br>
+6.Organize course content logically within the course interface for easy navigation.<br>
+7.Allow users to complete quizzes and assignments within each course to assess learning progress.<br>
+8.Optimize video streaming to minimize buffering and latency issues, ensuring a seamless viewing experience.<br>
 ### The system SHOULD:
-
-1. Present a user-friendly course catalog with search and filtering options for easy navigation.
-2. Design a course dashboard that organizes lecture videos, assignments, and quizzes in a clear manner.
-
-## Server Backend Requirements:
-
-### The system SHALL:
-
-1. Utilize either SQL or NoSQL database for efficient storage and retrieval of data.
-2. Integrate user authentication and authorization mechanisms to control access to resources securely.
-3. Implement storage and retrieval functionalities for course materials, assignments, and user progress data.
-4. Establish integration with video streaming services to facilitate the hosting of lecture videos.
-
-## Security Requirements:
-
-### The system SHALL:
-
-1. Employ secure mechanisms for user authentication to prevent unauthorized access.
-2. Implement encryption techniques to protect sensitive user information and academic records.
-3. Ensure robust access controls to prevent unauthorized access to course materials and user data.
+1.Integrate with video streaming services for hosting lecture videos.<br>
+2.Encrypt sensitive user information and academic records to ensure security.<br>
+3.Implement measures to protect against unauthorized access to course materials.<br>
+### The system MAY:
+1.Use either SQL or NoSQL for the database backend, based on scalability and specific requirements.<br>
+2.Include additional features for enhanced user engagement, such as discussion forums or live chat support.<br>
+3.Provide offline access to course materials for users in areas with limited internet connectivity.<br>
+### The system MUST NOT:
+1.Share user's personal data with third parties without explicit consent.<br>
+2.Modify or alter course materials without proper authorization from course instructors or administrators.<br>
