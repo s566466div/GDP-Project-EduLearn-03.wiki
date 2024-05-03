@@ -11,7 +11,8 @@ EduLearn's ability to address the problems encountered by online learning platfo
 ## Functional Requirements <br>
 **1.User Registration and Authentication:** Users should be able to create accounts and log in securely. <br>
 **2.Course Browsing and Enrollment:** Users can view a catalog of courses sorted by subjects and disciplines. They can enroll in courses of their choice <br>with a simple enrollment process.<br>
-**3. Content Access:** Upon enrollment, users should have access to all course materials including video lectures, reading materials, assignments, and <br>quizzes. Content should be organized logically within the course interface for easy navigation.<br>
+**3. Content Access:** Upon enrollment, users should have access to all course materials including video lectures, 
+<br>reading materials, assignments, and quizzes. Content should be organized logically within the course interface for easy navigation.<br>
 **4. Assessment Tools:** Users can complete quizzes and assignments provided within each course to assess their learning progress.<br>
 **5. Seamless Video Streaming:** Measures are taken to minimize buffering and latency issues, providing users with a seamless viewing experience.<br>
 
