@@ -1,5 +1,24 @@
-Non-functional Requirements(Iteration 1):
-1) Security : <br>
-*Encrypting data both during transmission and storage<br>
-*Role-based access control limits access to specific features or data to only those who are permitted.<br>
-*Daily updates and security checks to fix problems<br>
+## Non-Functional Requirements(Iteration 1):
+
+**1. Security:** <br>
+-Access to the system should be controlled based on user roles, with strong authentication and permission processes.<br>
+-Apply encryption to safeguard course materials and user data during transit and storage.<br>
+**2. Performance:**<br>
+-Video streaming should be optimized to minimize buffering and provide smooth playback across various network speeds.<br>
+-Reading materials and other content should be delivered efficiently to reduce load times, especially for users with slower internet connections.<br>
+**3.Device Compatibility:**<br>
+-The platform's user interface should be designed using responsive web design principles to ensure compatibility with different devices and screen sizes.<br>
+-Users should be able to access and interact with course content seamlessly regardless of the device they are using.<br>
+**4.Scalability:**<br>
+-The system should be designed to accommodate a growing user base and increasing volumes of course content.<br>
+**5.Regulatory Compliance:**<br>
+-The platform should comply with relevant data protection regulations to ensure the privacy and security of user data.<br>
+-Copyright laws and intellectual property rights should be respected, with proper permissions obtained for hosting and distributing course materials.<br>
+**6.Usability:**<br>
+-Employ clear and simple instructions to enable users to navigate the system successfully.<br>
+**7.Availability:**<br>
+-Ensure redundant storage systems for course materials to prevent data loss and maintain continuous access for users.<br>
+**8.Reliability:**<br>
+-Strive to maintain high availability by minimizing disruptions caused by maintenance or unexpected faults.<br>
+-Establish a thorough disaster recovery plan to uphold data integrity and sustain system operations in the event of major incidents.<br>
+
