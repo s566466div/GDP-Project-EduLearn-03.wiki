@@ -17,7 +17,7 @@
 ### **6.Usability:**<br>
 * Employ clear and simple instructions to enable users to navigate the system successfully.<br>
 ### **7.Availability:**<br>
-* Ensure continuous access to learning resources through redundant storage systems, reduce the risk of data loss and maintaining consistent availability. <br>
+* Ensure continuous access to learning resources through redundant storage systems, reducing the risk of data loss and maintaining consistent <br>availability. <br>
 * Strive for high availability and uptime to deliver uninterrupted learning experiences for users, minimizing downtime and ensuring seamless access to course materials.<br>
 ### **8.Reliability:**<br>
 * Strive to maintain high availability by minimizing disruptions caused by maintenance or unexpected faults.<br>
