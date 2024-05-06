@@ -10,7 +10,6 @@
 5.Grant enrolled users access to all course materials including video lectures, reading materials, assignments, and quizzes.<br>
 6.Organize course content logically within the course interface for easy navigation.<br>
 7.Allow users to complete quizzes and assignments within each course to assess learning progress.<br>
-8.Optimize video streaming to minimize buffering and latency issues, ensuring a seamless viewing experience.<br>
 ### The system SHOULD:
 1.Integrate with video streaming services for hosting lecture videos.<br>
 2.Encrypt sensitive user information and academic records to ensure security.<br>
