@@ -20,5 +20,5 @@
 -Ensure redundant storage systems for course materials to prevent data loss and maintain continuous access for users.<br>
 **8.Reliability:**<br>
 -Strive to maintain high availability by minimizing disruptions caused by maintenance or unexpected faults.<br>
--Establish a thorough disaster recovery plan to uphold data integrity and sustain system operations in the event of major incidents.<br>
+-Utilize real-time monitoring systems to identify and reduce potential concerns before theydevelop into critical issues.<br>
 
