@@ -9,7 +9,7 @@
 4.Enable users to enroll in courses with a simple enrollment process.<br>
 5.Grant enrolled users access to all course materials including video lectures, reading materials, assignments, and quizzes.<br>
 6.Design a user-friendly course dashboard that logically organizes course content for easy navigation.<br>
-7.Allow users to complete quizzes and assignments directly within the dashboard to track learning progress.<br>
+7.Include a feature for users to track their overall learning progress showing completed and pending tasks.<br>
 ### The system SHOULD:
 1.Integrate with video streaming services for hosting lecture videos.<br>
 2.Encrypt sensitive user information and academic records to ensure security.<br>
