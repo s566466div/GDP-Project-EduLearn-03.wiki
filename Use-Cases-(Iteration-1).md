@@ -40,7 +40,7 @@
 
 **Output:** Student will be able able to access all the course content.
 #### Use Case 5: Complete Quizzes and Assignments
-**Goal:** As a student, I want to complete quizzes and assignments to assess my learning progress.
+**Goal:** As a student, I want to complete quizzes and assignments to assess my learning progress.<br>
 **Interactions:** 
 * User navigates to the course dashboard.
 * User selects the quiz or assignment they want to complete. 
@@ -50,7 +50,7 @@
 
 **Output:** Student will be able to complete Quizzes and Assignments.
 #### Use Case 6: Progress Tracker
-**Goal:** As a student, I want to track my overall learning progress, showing completed and pending tasks.
+**Goal:** As a student, I want to track my overall learning progress, showing completed and pending tasks.<br>
 **Interactions:** 
 * System displays a summary of completed tasks and pending tasks for each enrolled course.
 * User can click on a specific course to view detailed progress information.
