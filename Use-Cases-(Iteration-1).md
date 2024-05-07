@@ -39,10 +39,10 @@
 **Goal:** As an enrolled student, I want to access course materials such as video lectures, reading materials, assignments, and quizzes.<br>
 **Input:**
 * User selects the enrolled course they want to access.
-* User selects a specific item (lecture, reading material, assignment, quiz) to view.<br>
+* User selects a specific item (video lecture, reading material, assignment, quiz) to view.<br>
 
 **Input Interactions:** 
-* System presents the course dashboard with lecture videos, reading materials, assignments, and quizzes.
+* System presents the course dashboard with video lectures, reading materials, assignments, and quizzes.
 * System retrieves and displays the selected content.
 * User interacts with the content as needed. <br>
 
