@@ -1,9 +1,10 @@
 ## Project: Edulearn
 #### Use case 1:User Registration
 **Goal:** As a new user (student or instructor), I want to securely register for an account on the platform.<br>
-**Input Interactions:**
+**Input:**
 * User navigates to the registration page. 
-* User provides personal information such as name, email, and password.
+* User provides personal information such as name, email, and password.<br>
+**Input Interactions:**
 * System validates the provided information. 
 * If validation is successful, the system creates a new user account. 
 * If validation fails or there are errors, the system displays appropriate error messages. <br>
