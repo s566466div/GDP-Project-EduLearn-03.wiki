@@ -47,7 +47,7 @@
 * User interacts with the content as needed. <br>
 
 **Expected Output:** Student will be able able to access all the course content.
-#### Use Case 5: Complete Quizzes and Assignments
+#### Use Case 5: Complete quizzes and assignments
 **Goal:** As a student, I want to complete quizzes and assignments to assess my learning progress.<br>
 **Input:**
 * User navigates to the course dashboard.
