@@ -1,55 +1,34 @@
 # List of Proposed Prototypes
-**1. Course Catalog Prototype**<br>
- * Interface that lets users explore and look up courses by keyword, discipline, and subject.<br>
- * Filtering options based on course duration, difficulty level, and instructor.<br>
- * Course details page with enrollment options, instructor bio, and course description displayed.<br>
+Here are the list of Proposed Prototypes for Edulearn Project:<br>
 
-**2. Course Dashboard Prototype**<br>
- * Dashboard for enrolled users displaying course progress, upcoming assignments, and completed quizzes.<br>
- * Access to lecture videos, reading materials, and supplementary resources.<br>
- * Integration of each course's completed and pending tasks with a progress tracker.<br>
+**Prototype 1:User Registration and Login** <br>
 
-**3. Progress Tracker Prototype**<br>
- * Interface showing tasks that have been finished and those that are still to be done in each course.<br>
- * Visual indicators for progress completion and deadlines.<br>
- * The ability to track overall course progress and mark activities as completed.<br>
+**Features:** <br>
+1.Develop a user registration form allowing students and instructors to create accounts securely.<br>
+2.Implement validation for user registration data.<br>
+3.Enable user profile creation, authentication and authorization.<br>
+4.Design a login page with username (email) and password fields, including password recovery options for users.<br>
+5.Implement storage for user profile data in the database.<br>
 
-**4. Authentication and Authorization Prototype**<br>
- * User registration and login functionality with secure authentication mechanisms.<br>
- * Options for account recovery and password resets for users.
+**Prototype 2:Course Catalog and Enrollment** <br>
 
-**5. Content Management Prototype**<br>
- * User progress data, assignments, and course materials are all stored and retrieved via a backend system.<br>
- * Integration of lecture videos with services that broadcast videos.<br>
- * Academic records and sensitive user data are encrypted and stored securely.<br>
+**Features:** <br>
+1.Design a catalog interface displaying available courses with search and filtering options based on subjects and disciplines.<br>
+2.Develop a  page for each course, showcasing course description, instructor details, and enrollment options.
+3.Create a page for the enrollment process, allowing users to easily enroll in courses of their choice.<br>
+4.Showcase confirmation messages for successful course enrollment.<br>
+5.Implement storage for course information and enrollment data in the database.<br>
 
-**6. Interface Design Prototype**<br>
- * User interface designs for course catalog, course dashboard, and progress tracker.<br>
- * wireframes and mockups that show the platform's design, usability, and visual components.<br>
+**Prototype 3:Course Dashboard** <br>
 
-**7. Security and Privacy Prototype**<br>
- * putting security measures in place to safeguard user identity and private information.<br>
- * sensitive data contained in the database is encrypted.<br>
- * safeguarding user accounts and course materials from illegal access.<br>
+**Features:** <br>
+1.Create a course dashboard interface displaying course content such as video lectures, reading materials, assignments, and quizzes.<br>
+2.Implement navigation options for users to easily access different course components.<br>
+3.Enable students to interact with course materials, submit assignments, and complete quizzes within the platform.<br>
+4.Implement storage for course content in the database.<br>
 
-**8. Performance Optimization Prototype**<br>
- * Optimization techniques for seamless video streaming and content delivery.<br>
- * Performance improvements on the server side to reduce latency and boost responsiveness.<br>
- * To guarantee continuous learning opportunities, high availability and uptime must be tested and optimized.<br>
+**Prototype 4:Progress Tracker**<br>
 
-**9. Database Prototype**<br>
- * Design and implementation of database schemas in NoSQL or SQL.<br>
- * creation of the database system needed to store user data, track progress, and store course data.<br>
- * Integration with backend systems to enable easy storing and retrieval of data.<br>
-
-**10. Testing and Quality Assurance Prototype**
-
-
-
-
-
-
-
-
-
-
+**Features:** <br>
+1.Create a progress tracker feature showing students' overall learning progress and completed/pending tasks for each enrolled course.<br>
+2.Implement storage for completed and pending tasks.<br>
