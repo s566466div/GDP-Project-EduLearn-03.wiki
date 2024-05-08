@@ -28,4 +28,5 @@
    - User can access this using their User ID for a particular course (Course ID)
    - Users can track their overall learning progress(Progress Percentage), showing completed and pending tasks.
 
-https://github.com/s566466div/GDP-Project-EduLearn-03/blob/main/images/DMP.png
+
+![ER Diagram](https://github.com/s566466div/GDP-Project-EduLearn-03/blob/main/images/DMP.png)
