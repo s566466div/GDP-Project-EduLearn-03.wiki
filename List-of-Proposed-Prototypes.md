@@ -22,7 +22,7 @@ Here are the list of Proposed Prototypes for Edulearn Project:<br>
 **Prototype 3:Course Dashboard** <br>
 
 **Features:** <br>
-1.Create a course dashboard interface displaying course content such as video lectures, reading materials, assignments, and quizzes.<br>
+1.Create a course dashboard interface displaying course content such as video lectures, reading materials, assignments, and  quizzes.<br>
 2.Implement navigation options for users to easily access different course components.<br>
 3.Enable students to interact with course materials, submit assignments, and complete quizzes within the platform.<br>
 4.Implement storage for course content in the database.<br>
