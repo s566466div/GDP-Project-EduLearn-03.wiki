@@ -30,7 +30,22 @@
 **7. Security and Privacy Prototype**<br>
  * putting security measures in place to safeguard user identity and private information.<br>
  * sensitive data contained in the database is encrypted.<br>
- * 
+ * safeguarding user accounts and course materials from illegal access.<br>
+
+**8. Performance Optimization Prototype**<br>
+ * Optimization techniques for seamless video streaming and content delivery.<br>
+ * Performance improvements on the server side to reduce latency and boost responsiveness.<br>
+ * To guarantee continuous learning opportunities, high availability and uptime must be tested and optimized.<br>
+
+**9. Database Prototype**<br>
+ * Design and implementation of database schemas in NoSQL or SQL.<br>
+ * creation of the database system needed to store user data, track progress, and store course data.<br>
+ * Integration with backend systems to enable easy storing and retrieval of data.<br>
+
+**10. Testing and Quality Assurance Prototype**
+
+
+
 
 
 
