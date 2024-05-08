@@ -14,7 +14,7 @@ Here are the list of Proposed Prototypes for Edulearn Project:<br>
 
 **Features:** <br>
 1.Design a catalog interface displaying available courses with search and filtering options based on subjects and disciplines.<br>
-2.Develop a  page for each course, showcasing course description, instructor details, and enrollment options.
+2.Develop a  page for each course, showcasing course description, instructor details, and enrollment options.<br>
 3.Create a page for the enrollment process, allowing users to easily enroll in courses of their choice.<br>
 4.Showcase confirmation messages for successful course enrollment.<br>
 5.Implement storage for course information and enrollment data in the database.<br>
