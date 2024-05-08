@@ -29,4 +29,4 @@
    - Users can track their overall learning progress(Progress Percentage), showing completed and pending tasks.
 
 
-![ER Diagram](https://github.com/s566466div/GDP-Project-EduLearn-03/blob/main/images/dmp1.png)
+![ER Diagram](https://github.com/s566466div/GDP-Project-EduLearn-03/blob/main/images/erdmp.png)
