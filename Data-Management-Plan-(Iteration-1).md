@@ -2,12 +2,13 @@
 
 ## Summary of Data to Store:
 
+
 1. **User Data:**
    - User ID 
-   - Name
    - Email
    - Password 
    - User type (student or instructor)
+   - Name
    
 
 2. **Course Data:**
@@ -22,9 +23,25 @@
    - Course ID (foreign key referencing Course ID)
    - Content type (video lecture, reading material, assignment, quiz)
    - Content title
-   - Content URL or file path
+   - Content file path
 
-4. **User Progress:**
+4. **Quizzes**
+   - Quiz ID
+   - Course ID
+   - Quiz Title
+   - Description
+   - Due Date
+   - Maximum Score
+
+5. **Assignments**
+   - Assignment ID
+   - Course ID
+   - Assignment Title
+   - Description
+   - Due Date
+   - Maximum Score
+
+6. **User Progress:**
    - User ID (foreign key referencing User ID)
    - Course ID (foreign key referencing Course ID)
    - Completed tasks (lectures, assignments, quizzes)
@@ -35,15 +52,25 @@
 ![ER Diagram](https://github.com/s566466div/GDP-Project-EduLearn-03/blob/main/images/erdmp.png)
 
 ### Initial Plans for Data Security:
+**1. User Authentication:**
+- Securely store user passwords using encryption techniques (e.g., bcrypt).
+- Implement password retrieval/reset procedures securely.
 
-1. **Access Restriction:**
-   - Implement role-based access control to restrict access to sensitive data.
-   - Users can only access their own data and course-related data they are enrolled in.
-   - Instructors have additional access rights to manage course content and view student progress.
+**2. Role-Based Access Control (RBAC):**
+- Assign roles (student, instructor, admin) to users to control access to specific features.
+- Ensure that only authorized users can access restricted functionalities.
 
-2. **Encryption:**
-   - Encrypt sensitive user information such as passwords using strong encryption algorithms (e.g., bcrypt).
-   - Use HTTPS protocol for secure data transmission between client and server.
+**3. Encryption:**
+- Encrypt sensitive data (e.g., passwords, user progress) using strong encryption methods.
+- Use HTTPS to secure data transmission between clients and the server.
+
+**4. Database Security:**
+- Control access to the database to limit who can interact with it directly.
+- Keep the database software up to date with regular updates and patches.
+
+**5. Data Backups:**
+- Regularly backup data to prevent loss due to accidents or security breaches.
+
 
 ## Mapping of Functional Requirements to Data Storage:
 
