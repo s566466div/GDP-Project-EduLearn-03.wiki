@@ -33,7 +33,7 @@ Here are the list of Proposed Prototypes for Edulearn Project:<br>
 1.Visualization of video lectures, reading materials, assignments, and quizzes.<br>
 2.Interaction options for users to engage with the content.<br>
 
-**Prototype 5:Quizzes and Assignments Prototype:**
+**Prototype 5:Quizzes and Assignments**
 
 **Features:**<br>
 1.Design a layout for quizzes and assignments presenting questions and tasks.<br>
