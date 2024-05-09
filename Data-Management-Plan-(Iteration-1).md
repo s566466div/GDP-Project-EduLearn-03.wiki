@@ -78,7 +78,7 @@
 4. **Course Enrollment :**
    - **Data Stored:** Enrollment status of users in courses.
 5. **Course Content :**
-   - **Data Stored:** Course content information including content type, title, and file path.
+   - **Data Stored:** Course content information including content type(Lecture Videos, Reading materials, quizzes and assignments), title, and file path.
 6. **Quizzes and Assignments :**
    - **Data Stored:** Quiz and assignment details such as ID, title, description, due date, and maximum score.
 7. **Data Encryption :**
