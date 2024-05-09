@@ -53,20 +53,16 @@
 
 ### Initial Plans for Data Security:
 **1. User Authentication:**
-- Securely store user passwords using encryption techniques (e.g., bcrypt).
-- Implement password retrieval/reset procedures securely.
+- Securely store user's passwords using encryption techniques.
 
 **2. Role-Based Access Control (RBAC):**
-- Assign roles (student, instructor, admin) to users to control access to specific features.
-- Ensure that only authorized users can access restricted functionalities.
+- Assign roles (student, instructor) to users to control access to specific features. Ensure that only authorized users can access restricted functionalities.
 
 **3. Encryption:**
-- Encrypt sensitive data (e.g., passwords, user progress) using strong encryption methods.
-- Use HTTPS to secure data transmission between clients and the server.
+- Encrypt sensitive data (e.g., passwords, user progress) using strong encryption methods. Use HTTPS to secure data transmission between clients and the server.
 
 **4. Database Security:**
-- Control access to the database to limit who can interact with it directly.
-- Keep the database software up to date with regular updates and patches.
+- Control access to the database to limit who can interact with it directly. Keep the database software up to date with regular updates and patches.
 
 **5. Data Backups:**
 - Regularly backup data to prevent loss due to accidents or security breaches.
