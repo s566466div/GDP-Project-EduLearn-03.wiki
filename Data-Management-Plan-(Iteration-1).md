@@ -70,32 +70,25 @@
 
 ## Mapping of Functional Requirements to Data Storage:
 
- 1. **User Registration & Authentication:**
-   - User data (User ID, password , User Type ,Name, Email) are stored in the database.
-   - Authentication mechanism validates user credentials during login.
- 
-2. **Browse and Enroll in Courses:**
-   - Course data stored in the database, including instructor ID and enrollment status.
-   - User can browse available courses and enroll in them based on Course ID.
-   - User can use the course description to know about the course.
+ 1. **User Registration:**
+   - **Data Stored: ** (User ID, password , User Type ,Name, Email) are stored in the database.
+ 2. **User Authentication :**
+   - **Data Stored:** User credentials (email and password) for authentication.
+3. **Course Catalog :**
+   - **Data Stored:** Course information such as course ID, name, and description.
+4. **Course Enrollment :**
+   - **Data Stored:** Enrollment status of users in courses.
+5. **Course Content :**
+   - **Data Stored:** Course content information including content type, title, and file path.
+6. **Quizzes and Assignments :**
+   - **Data Stored:** Quiz and assignment details such as ID, title, description, due date, and maximum score.
+7. **Data Encryption :**
+   - **Data Stored:** Sensitive user information (e.g., passwords) and academic records encrypted using strong encryption methods.
+8. **Role-Based Access Control (RBAC) :**
+   - **Data Stored:** User roles (student, instructor) to control access to specific features and functionalities.
+9. **Database Security :**
+    - **Data Stored:** Implement access controls at the database level to restrict unauthorized access.
 
-3. **Access Course Content:**
-   - Course content stored in the database with proper associations to courses (Content ID).
-   - User can access course materials using the (Course ID) and the Type using Content Type.
-   - User can view the content( Content Title) and access them(Content File Path).
- 
-4. **Quizzes:**
-   - User can access the quiz (Quiz ID) of the specific course(Course ID).
-   - User can attempt the quiz ( Quiz Title, Description, Due date, Maximum Score)
-
-5. **Assignments:**
-   - User can access the assignment (assignment ID) of the specific course(Course ID).
-   - User can view other information related to the assignment( Assignment Title, Description, Due date, Maximum Score).
-
-6. **Progress Tracker:**
-   - User progress data stored and updated in the database.
-   - User can access this using their User ID for a particular course (Course ID)
-   - Users can track their overall learning progress(Progress Percentage), showing completed and pending tasks.
 
 
 
