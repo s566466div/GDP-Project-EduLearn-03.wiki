@@ -83,7 +83,7 @@
    - **Data Stored:** Quiz and assignment details such as ID, title, description, due date, and maximum score.
 7. **Data Encryption :**
    - **Data Stored:** Sensitive user information (e.g., passwords) and academic records encrypted using strong encryption methods.
-8. **Role-Based Access Control (RBAC) :**
+8. **Access Control :**
    - **Data Stored:** User roles (student, instructor) to control access to specific features and functionalities.
 9. **Database Security :**
     - **Data Stored:** Implement access controls at the database level to restrict unauthorized access.
