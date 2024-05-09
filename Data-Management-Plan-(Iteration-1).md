@@ -12,16 +12,16 @@
    
 
 2. **Course Data:**
-   - Course ID (auto-generated)
+   - Course ID 
    - Course name
    - Course description
-   - Instructor ID (foreign key referencing User ID)
+   - Instructor ID 
    - Enrollment status
 
 3. **Course Content:**
-   - Content ID (auto-generated)
-   - Course ID (foreign key referencing Course ID)
-   - Content type (video lecture, reading material, assignment, quiz)
+   - Content ID 
+   - Course ID 
+   - Content type 
    - Content title
    - Content file path
 
@@ -42,9 +42,9 @@
    - Maximum Score
 
 6. **User Progress:**
-   - User ID (foreign key referencing User ID)
-   - Course ID (foreign key referencing Course ID)
-   - Completed tasks (lectures, assignments, quizzes)
+   - User ID 
+   - Course ID 
+   - Completed tasks 
    - Pending tasks
    - Progress percentage
 
