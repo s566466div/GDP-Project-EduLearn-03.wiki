@@ -4,49 +4,49 @@
 
 
 1. **User Data:**
-   - User ID 
-   - Email
-   - Password 
-   - User type (student or instructor)
-   - Name
+   - User ID (Integer)
+   - Email (String)
+   - Password (String)
+   - User type (student or instructor)(String)
+   - Name (String)
    
 
 2. **Course Data:**
-   - Course ID 
-   - Course name
-   - Course description
-   - Instructor ID 
-   - Enrollment status
+   - Course ID (Integer)
+   - User ID (Integer)
+   - Course name (String)
+   - Course description (String)
+   - Enrollment status(String or Boolean)
 
 3. **Course Content:**
-   - Content ID 
-   - Course ID 
-   - Content type 
-   - Content title
-   - Content file path
+   - Content ID (Integer)
+   - Course ID (Integer)
+   - Content type (String: "video lectures", "reading materials", "quizzes", "assignments")
+   - Content title (String) 
+   - Content file path (String)
 
 4. **Quizzes**
-   - Quiz ID
-   - Course ID
-   - Quiz Title
-   - Description
-   - Due Date
-   - Maximum Score
+   - Quiz ID (Integer)
+   - Course ID (Integer)
+   - Quiz Title (String)
+   - Description (String)
+   - Due Date (Date or Date Time)
+   - Maximum Score (Float or Integer)
 
 5. **Assignments**
-   - Assignment ID
-   - Course ID
-   - Assignment Title
-   - Description
-   - Due Date
-   - Maximum Score
+   - Assignment ID (Integer)
+   - Course ID (Integer)
+   - Assignment Title (String)
+   - Description (String)
+   - Due Date (Date or Date Time)
+   - Maximum Score (Float or Integer)
 
 6. **User Progress:**
-   - User ID 
-   - Course ID 
-   - Completed tasks 
-   - Pending tasks
-   - Progress percentage
+   - User ID (Integer)
+   - Course ID (Integer)
+   - Completed tasks (Integer)
+   - Pending tasks (Integer)
+   - Progress percentage (Float or Integer, representing percentage)
 
 
 ![ER Diagram](https://github.com/s566466div/GDP-Project-EduLearn-03/blob/main/images/erdmp.png)
