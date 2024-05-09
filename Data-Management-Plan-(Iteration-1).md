@@ -85,6 +85,8 @@
    - **Data Stored:** Sensitive user information (e.g., passwords) and academic records encrypted using strong encryption methods.
 8. **Database Security :**
     - **Data Stored:** Implement access controls at the database level to restrict unauthorized access.
+9. **Course Dashboard:**
+    - **Data Stored:** Structured information regarding course content, user progress, and user interactions.
 
 
 
