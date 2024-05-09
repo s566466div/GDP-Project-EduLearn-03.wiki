@@ -4,16 +4,16 @@
 
 
 1. **User Data:**
-   - User ID (Integer)
-   - Email (String)
-   - Password (String)
+   - User ID (VARCHAR)
+   - Email (VARCHAR)
+   - Password (VARCHAR)
    - User type (student or instructor)(String)
    - Name (String)
    
 
 2. **Course Data:**
    - Course ID (Integer)
-   - User ID (Integer)
+   - User ID (VARCHAR)
    - Course name (String)
    - Course description (String)
    - Enrollment status(String or Boolean)
@@ -42,7 +42,7 @@
    - Maximum Score (Float or Integer)
 
 6. **User Progress:**
-   - User ID (Integer)
+   - User ID (VARCHAR)
    - Course ID (Integer)
    - Completed tasks (Integer)
    - Pending tasks (Integer)
