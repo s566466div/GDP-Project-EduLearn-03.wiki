@@ -49,7 +49,7 @@
    - Progress percentage (Float or Integer, representing percentage)
 
 
-![ER Diagram](https://github.com/s566466div/GDP-Project-EduLearn-03/blob/main/images/erdmp.png)
+![ER Diagram](https://github.com/s566466div/GDP-Project-EduLearn-03/blob/main/images/ERDMPUP.png)
 
 ### Initial Plans for Data Security:
 **1. User Authentication:**
