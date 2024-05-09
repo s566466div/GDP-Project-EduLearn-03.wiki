@@ -71,7 +71,7 @@
 ## Mapping of Functional Requirements to Data Storage:
 
  1. **User Registration:**
-   - **Data Stored: ** (User ID, password , User Type ,Name, Email) are stored in the database.
+   - **Data Stored:** (User ID, password , User Type ,Name, Email) are stored in the database.
  2. **User Authentication :**
    - **Data Stored:** User credentials (email and password) for authentication.
 3. **Course Catalog :**
