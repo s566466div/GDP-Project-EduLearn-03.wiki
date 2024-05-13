@@ -4,7 +4,7 @@
 
 
 1. **User Data:**
-   - User ID (VARCHAR)
+   - User ID (VARCHAR) (P.K)
    - Email (VARCHAR)
    - Password (VARCHAR)
    - User type (student or instructor)(String)
@@ -12,42 +12,41 @@
    
 
 2. **Course Data:**
-   - Course ID (Integer)
-   - User ID (VARCHAR)
+   - Course ID (Integer) (P.K)
+   - User ID (VARCHAR) (F.K)
    - Course name (String)
    - Course description (String)
    - Enrollment status(String or Boolean)
 
 3. **Course Content:**
-   - Content ID (Integer)
-   - Course ID (Integer)
+   - Content ID (Integer) (P.K)
+   - Course ID (Integer) (F.K)
    - Content type (String: "video lectures", "reading materials", "quizzes", "assignments")
    - Content title (String) 
    - Content file path (String)
 
 4. **Quizzes**
-   - Quiz ID (Integer)
-   - Course ID (Integer)
+   - Quiz ID (Integer) (P.K)
+   - Course ID (Integer) (F.K)
    - Quiz Title (String)
    - Description (String)
    - Due Date (Date or Date Time)
    - Maximum Score (Float or Integer)
 
 5. **Assignments**
-   - Assignment ID (Integer)
-   - Course ID (Integer)
+   - Assignment ID (Integer) (P.K)
+   - Course ID (Integer) (F.K)
    - Assignment Title (String)
    - Description (String)
    - Due Date (Date or Date Time)
    - Maximum Score (Float or Integer)
 
 6. **User Progress:**
-   - User ID (VARCHAR)
-   - Course ID (Integer)
+   - User ID (VARCHAR) (P.K,F.K1)
+   - Course ID (Integer) (P.K,F.K2)
    - Completed tasks (Integer)
    - Pending tasks (Integer)
-   - Progress percentage (Float or Integer, representing percentage)
-
+   - Progress percentage (Float or Integer, representing percentage) 
 
 ![ER Diagram](https://github.com/s566466div/GDP-Project-EduLearn-03/blob/main/images/ERDMPUP.png)
 
