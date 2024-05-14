@@ -1,6 +1,6 @@
 #### Functional Requirements:
 **The system MUST:** <br>
-1.Provide user registration functionality allowing users(Students and Instructor) to create accounts securely.<br>
+1.Provide user registration functionality allowing users(Students and Instructors) to create accounts securely.<br>
 2.Authenticate users(Students and Instructors) securely during login processes.<br>
 3.Offer a course catalog with search and filtering options.<br>
 4.Enable students to browse and enroll in courses across various subjects and disciplines with a simple enrollment process.<br>
