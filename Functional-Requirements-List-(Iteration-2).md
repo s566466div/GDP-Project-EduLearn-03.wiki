@@ -2,8 +2,8 @@
 **The system MUST:** <br>
 1.Provide user registration functionality allowing users(Student and Instructor) to create accounts securely.<br>
 2.Authenticate users(Student and Instructor) securely during login processes.<br>
-3.Offer a course catalog featuring various subjects and disciplines.<br>
-4.Enable students to enroll in courses with a simple enrollment process.<br>
+3.Offer a course catalog with search and filtering options.<br>
+4.Enable students to browse and enroll in courses across various subjects and disciplines with a simple enrollment process.<br>
 5.Grant enrolled students to access all course materials including video lectures, reading materials, assignments, and quizzes.<br>
 6.Design a user-friendly course dashboard that logically organizes course content for easy navigation.<br>
 7.Include a feature for students to track their overall learning progress showing completed and pending tasks.<br>
