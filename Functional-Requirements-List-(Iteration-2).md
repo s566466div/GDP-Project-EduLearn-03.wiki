@@ -7,7 +7,6 @@
 5.Grant enrolled students to access all course materials including video lectures, reading materials, assignments, and quizzes.<br>
 6.Design a user-friendly course dashboard that logically organizes course content for easy navigation.<br>
 7.Include a feature for students to track their overall learning progress showing completed and pending tasks.<br>
-8.Utilize SQL for the database backend to ensure structured data storage and scalability.
 
 **The system SHOULD:** <br>
 1.Integrate with video streaming services for hosting lecture videos.<br>
