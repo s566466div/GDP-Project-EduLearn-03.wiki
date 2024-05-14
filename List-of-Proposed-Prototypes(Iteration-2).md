@@ -45,7 +45,7 @@ Here are the updated list of Proposed Prototypes for Edulearn Project:<br>
 **Features:**<br>
 1.Design a layout for quizzes and assignments presenting questions and tasks.<br>
 2.Provide a Submission process for completed quizzes and assignments.<br>
-3.Feedback mechanism for evaluating user responses.<br>
+3.Provide a grade after evaluating student responses.<br>
 
 **Prototype 7:Progress Tracker**<br>
 
