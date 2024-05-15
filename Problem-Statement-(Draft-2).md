@@ -1,4 +1,4 @@
-# Problem Statement (Draft 2)<br>
+
 When it comes to online learning platforms, a lot of inefficiencies get in the way of the smooth operation and ideal user experience, so it's important to look closely at the problems that arise. The current generation of online learning platforms has several obstacles that prevent them from being effective and from satisfying users in all areas of the platform. The achievement of learning objectives and the provision of a supportive learning environment are consistently hampered by these inefficiencies.<br>
 
 Firstly, the limitations in search and filtering options within the course catalog pose significant hurdles for users. The inadequacy of these capabilities undermines users' ability to discover and enroll in courses efficiently, consequently discouraging exploration and hindering the discovery of new content.<br>
