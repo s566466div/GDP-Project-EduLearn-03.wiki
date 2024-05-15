@@ -25,18 +25,18 @@
 **Expected Output:** Successful login, granting access to user's profile  or error message for invalid credentials.
 
 #### Use Case 3: Course Catalog
-**Goal:** Browse available courses and view detailed information.<br>
+**Goal:** As a student, I want to browse available courses and view detailed information about courses.<br>
 **Input:**
 * User navigates to the course catalog.
 * User utilizes search and filtering options to find courses matching their interests or requirements.
 * User clicks on a course to view detailed information.
 
 **Input Interactions:**
-* System presents a list of available courses with relevant details such as title, description, instructor name, duration, and enrollment status.
+* System presents a list of available courses with relevant details such as title and description.
 * User can click on a course to view more detailed information.
-* System provides options for sorting and filtering courses based on criteria like subject, discipline, level, or popularity.<br>
+* System provides options for sorting and filtering courses based on criteria like subject or discipline.<br>
 
-**Expected Output:** User interacts with the course catalog, viewing detailed information about available courses and making informed decisions about enrollment.
+**Expected Output:** User interacts with the course catalog, viewing detailed information about available courses.
 
 #### Use Case 4: Browse and Enroll in Courses
 **Goal:** As a student, I want to browse available courses and enroll in courses that I am interested in.<br>
