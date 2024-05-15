@@ -51,7 +51,7 @@
    - Pending tasks (Integer)
    - Progress percentage (Float or Integer, representing percentage) 
 
-![ER Diagram](https://github.com/s566466div/GDP-Project-EduLearn-03/blob/main/images/ERDMPUP.png)
+![ER Diagram](https://github.com/s566466div/GDP-Project-EduLearn-03/blob/main/images/updatedERDiagram.png)
 
 ### Initial Plans for Data Security:
 **1. User Authentication:**
