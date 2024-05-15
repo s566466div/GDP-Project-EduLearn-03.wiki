@@ -1,6 +1,6 @@
 # Use Cases (Iteration 2)
 #### Use case 1:User Registration
-**Goal:** As a new user (student or instructor), I want to securely register for an account on the platform.<br>
+**Goal:** As a new user (Student or Instructor), I want to securely register for an account on the platform.<br>
 **Input:**
 * User navigates to the registration page. 
 * User provides personal information such as name, email, and password.<br>
@@ -12,7 +12,7 @@
 
 **Expected Output:** Confirmation of successful registration or error messages for unsuccessful registration attempts.
 #### Use Case 2: User Authentication
-**Goal:** As a registered user (student or instructor), I want to securely authenticate myself to access the platform.<br>
+**Goal:** As a registered user (Student or Instructor), I want to securely authenticate myself to access the platform.<br>
 **Input:**
 * User navigates to the login page. 
 * User enters their username (email) and password.
@@ -85,7 +85,7 @@
 * System updates user progress based on completed quizzes and assignments. <br>
 
 **Expected Output:** Student will be able to complete Quizzes and Assignments.
-#### Use Case 7: Progress Tracker
+#### Use Case 8: Progress Tracker
 **Goal:** As a student, I want to track my overall learning progress, showing completed and pending tasks.<br>
 **Input:**
 * Student can click on a specific course to view detailed progress information.<br>
