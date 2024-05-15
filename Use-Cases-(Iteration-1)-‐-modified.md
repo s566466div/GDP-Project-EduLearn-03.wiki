@@ -23,6 +23,7 @@
 * If credentials are invalid, system displays an error message. <br>
 
 **Expected Output:** Successful login, granting access to user's profile  or error message for invalid credentials.
+
 #### Use Case 3: Browse and Enroll in Courses
 **Goal:** As a student, I want to browse available courses and enroll in courses that I am interested in.<br>
 **Input:**
