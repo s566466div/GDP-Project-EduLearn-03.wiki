@@ -43,7 +43,7 @@
 **Input:**
 * Student navigates to the course catalog.
 * Student browses available courses or uses search and filtering options to find specific courses.
-* Student go through course information across various subjects and disciplines.<br>
+* Students go through course information across various subjects and disciplines.<br>
 
 **System Interactions:** 
 * If satisfied, Student enrolls in the course.
@@ -73,7 +73,7 @@
 * Student interacts with the content as needed. <br>
 
 **Expected Output:** Student will be able able to access all the course content.
-#### Use Case 7: Complete quizzes and assignments
+#### Use Case 7: Complete quizzes and assignments.
 **Goal:** As a student, I want to complete quizzes and assignments to assess my learning progress.<br>
 **Input:**
 * Student navigates to the course dashboard.
