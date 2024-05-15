@@ -90,7 +90,7 @@
 **Input:**
 * Student can click on a specific course to view detailed progress information.<br>
 
-**Input Interactions:** 
+**System Interactions:** 
 * System displays a summary of completed tasks and pending tasks for each enrolled course.
 * System provides detailed progress information such as completed or pending lectures, assignments, and quizzes. <br>
 
