@@ -34,9 +34,10 @@
 * System presents a list of available courses with relevant details such as title, description, instructor name, duration, and enrollment status.<br>
 * User can click on a course to view more detailed information.<br>
 * System provides options for sorting and filtering courses based on criteria like subject, discipline, level, or popularity.<br>
+
 **Expected Output:** User interacts with the course catalog, viewing detailed information about available courses and making informed decisions about enrollment.
 
-#### Use Case 3: Browse and Enroll in Courses
+#### Use Case 4: Browse and Enroll in Courses
 **Goal:** As a student, I want to browse available courses and enroll in courses that I am interested in.<br>
 **Input:**
 * User navigates to the course catalog.
@@ -48,7 +49,7 @@
 * User receives confirmation of successful enrollment.<br>
 
 **Expected Output:** Successful enrollment of courses.
-#### Use Case 4:Course Dashboard
+#### Use Case 5:Course Dashboard
 **Goal:** As a student, I want to interact with a user-friendly course dashboard that logically organizes course content for easy navigation.<br>
 **Input:**
 * User accesses the course dashboard for the enrolled course.<br>
@@ -59,7 +60,7 @@
 * User clicks on various sections to access course materials and track progress.<br>
 
 **Expected Output:** User interacts with a logically organized course dashboard, facilitating easy navigation and access to course content.
-#### Use Case 5: Access Course Content
+#### Use Case 6: Access Course Content
 **Goal:** As an enrolled student, I want to access course materials such as video lectures, reading materials, assignments, and quizzes.<br>
 **Input:**
 * User selects the enrolled course they want to access.
@@ -71,7 +72,7 @@
 * User interacts with the content as needed. <br>
 
 **Expected Output:** Student will be able able to access all the course content.
-#### Use Case 6: Complete quizzes and assignments
+#### Use Case 7: Complete quizzes and assignments
 **Goal:** As a student, I want to complete quizzes and assignments to assess my learning progress.<br>
 **Input:**
 * User navigates to the course dashboard.
