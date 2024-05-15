@@ -5,7 +5,7 @@
 * User navigates to the registration page. 
 * User provides personal information such as name, email, and password.<br>
 
-**Input Interactions:**
+**System Interactions:**
 * System validates the provided information. 
 * If validation is successful, the system creates a new user account. 
 * If validation fails or there are errors, the system displays appropriate error messages. <br>
@@ -17,7 +17,7 @@
 * User navigates to the login page. 
 * User enters their username (email) and password.
 
-**Input Interactions:**
+**System Interactions:**
 * System validates the credentials. 
 * If credentials are valid, system grants access to the user's account.
 * If credentials are invalid, system displays an error message. <br>
@@ -31,7 +31,7 @@
 * User utilizes search and filtering options to find courses matching their interests or requirements.
 * User clicks on a course to view detailed information.
 
-**Input Interactions:**
+**System Interactions:**
 * System presents a list of available courses with relevant details such as title and description.
 * User can click on a course to view more detailed information.
 * System provides options for sorting and filtering courses based on criteria like subject or discipline.<br>
@@ -45,7 +45,7 @@
 * User browses available courses or uses search and filtering options to find specific courses.
 * User go through course information across various subjects and disciplines.<br>
 
-**Input Interactions:** 
+**System Interactions:** 
 * If satisfied, user enrolls in the course.
 * User receives confirmation of successful enrollment.<br>
 
@@ -56,7 +56,7 @@
 * User accesses the course dashboard for the enrolled course.<br>
 * User navigates through different sections of the dashboard.<br>
 
-**Input Interactions:** 
+**System Interactions:** 
 * System displays a organized course dashboard.<br>
 * User clicks on various sections to access course materials and track progress.<br>
 
@@ -67,7 +67,7 @@
 * User selects the enrolled course they want to access.
 * User selects a specific item (video lecture, reading material, assignment, quiz) to view.<br>
 
-**Input Interactions:** 
+**System Interactions:** 
 * System presents the course dashboard with video lectures, reading materials, assignments, and quizzes.
 * System retrieves and displays the selected content.
 * User interacts with the content as needed. <br>
@@ -79,7 +79,7 @@
 * User navigates to the course dashboard.
 * User selects the quiz or assignment they want to complete. <br>
 
-**Input Interactions:** 
+**System Interactions:** 
 * User completes the quiz or assignment.
 * System evaluates the user's responses and provides feedback.
 * System updates user progress based on completed quizzes and assignments. <br>
