@@ -15,6 +15,8 @@ Additionally, usability and accessibility concerns persist across multiple devic
 
 Moreover, the absence of a comprehensive course dashboard and progress tracker further complicates users' ability to monitor their learning activities effectively. The lack of a centralized platform for tracking progress and managing course activities adds to user confusion and frustration.<br>
 
+Finally, there is a serious security risk associated with the possibility of unwanted access to private user information. User security and privacy may be jeopardized by inefficiencies in the server backends user authentication and permission procedures, which put users at danger of unwanted data access.<br>
+
 To sum up, there are a lot of inefficiencies in online learning platforms right now that prevent them from being productive and from satisfying users. In order to overcome these obstacles, a thorough grasp of the underlying problems and a determined effort to put solutions in place that improve these platforms' usability and functionality are needed.<br>
 
 
