@@ -4,17 +4,17 @@
 2.Paste each query into your database interface and execute them one by one.<br>
 3.This will create the necessary tables and populate them with sample data.<br>
 
--- to drop database if exists<br>
+**-- to drop database if exists**<br>
 
    Drop database if exists edulearn;<br>
  
--- Create database <br>
+**-- Create database** <br>
 
 CREATE DATABASE edulearn; 
--- Use the created database <br>
+**-- Use the created database** <br>
 USE edulearn; <br>
   
--- Create users table <br>
+**-- Create users table** <br>
 
 CREATE TABLE users ( 
     user_id INT PRIMARY KEY,
@@ -24,7 +24,7 @@ CREATE TABLE users (
     name VARCHAR(255) NOT NULL 
 ); <br>
   
--- Create courses table <br>
+**-- Create courses table <br>
 
 CREATE TABLE courses ( 
     course_id INT PRIMARY KEY, 
