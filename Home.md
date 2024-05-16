@@ -1,5 +1,6 @@
 | Project - EduLearn-03 |
 |-----------------------|
+|**Software requirements specification (SRS) :** [Software requirements specification (SRS)](https://github.com/s566466div/GDP-Project-EduLearn-03/wiki/Software-requirements-specification-(SRS))|
 | **Main User:** [GitHub](https://github.com/s566466div/GDP-Project-EduLearn-03) |
 | **About the Developers:** [Wiki Page](https://github.com/s566466div/GDP-Project-EduLearn-03/wiki/About-the-Developers) |
 | **Problem Statement:** [Problem Statement Page](https://github.com/s566466div/GDP-Project-EduLearn-03/wiki/Problem-Statement) |
