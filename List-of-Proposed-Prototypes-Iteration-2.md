@@ -1,1 +1,0 @@
-List of Proposed Prototypes Iteration 2:
