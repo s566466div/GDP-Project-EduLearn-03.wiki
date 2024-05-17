@@ -112,19 +112,31 @@ INSERT INTO user_progress (user_id, course_id, completed_tasks, pending_tasks, p
 
 ## Instructions for Loading Test Data into MySQL Database
 
-1. **Save the SQL Dump File**: Save the above SQL dump content into a file named `edulearn_seed_data.sql`.
 
-2. **Open MySQL Command Line or MySQL Workbench**:
-   - **Using MySQL Command Line**:
-     - Start MySQL by entering your user details.
-     - Load the SQL Dump File using this command:
-       ```sh
-       mysql> source path/to/edulearn_seed_data.sql;
-       ```
-   - **Using MySQL Workbench**:
-     - Open MySQL Workbench and connect to your MySQL server.
-     - Go to `File -> Open SQL Script...` and select the `edulearn_seed_data.sql` file.
-     - Click the `Execute` button to run the script.
+1. If the attached SQL dump file doesn't download, you can clone the project from GitHub using the following command:
+   ```sh
+   git clone https://github.com/s566466div/GDP-Project-EduLearn-03.git
+   ```
+
+2. In the cloned project, navigate to the `images` directory where you will find the SQL file named `edulearn_seed_data.sql`.
+
+3. Save the SQL dump content from the GitHub repository into a file named `edulearn_seed_data.sql`.
+
+4. Open the MySQL Command Line or MySQL Workbench.
+
+5. To use the MySQL Command Line:
+   - Start MySQL by entering your user details.
+   - Load the SQL dump file using the following command:
+     ```sql
+     source path/to/edulearn_seed_data.sql;
+     ```
+   Replace `path/to/edulearn_seed_data.sql` with the actual path to your SQL file.
+
+6. To use MySQL Workbench:
+   - Open MySQL Workbench and connect to your MySQL server.
+   - Go to `File -> Open SQL Script...` and select the `edulearn_seed_data.sql` file.
+   - Click the Execute button to run the script.
+
 
 ## Adding More Records
 
