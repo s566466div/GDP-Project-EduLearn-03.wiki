@@ -1,8 +1,3 @@
-Here is your content formatted in Markdown, suitable for your GitHub Wiki:
-
-# Seed Data
-
-Wiki-page link: [Seed Data](https://github.com/s566466div/GDP-Project-EduLearn-03/wiki/Seed-Data)
 
 ## SQL Script
 
