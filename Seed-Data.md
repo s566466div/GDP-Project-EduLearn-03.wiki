@@ -3,6 +3,16 @@
 
 Here is the schema created by the SQL script:
 
+* Create database 
+```
+CREATE DATABASE edulearn; 
+```
+* Use the created database
+``` 
+USE edulearn; 
+```
+
+* **Creating Tables**
 - **users** table:
   ```sql
   CREATE TABLE users (
