@@ -165,4 +165,3 @@ SELECT * FROM assignments;
 SELECT * FROM user_progress;
 ```
 
-This documentation should help users to easily understand how to use your SQL script and load the test data into the MySQL database. You can add this Markdown content to your GitHub Wiki page for easy access and reference.
