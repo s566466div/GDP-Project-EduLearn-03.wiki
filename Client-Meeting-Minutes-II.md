@@ -7,3 +7,14 @@
 &nbsp;&nbsp;&nbsp;Vani Battu<br>
 &nbsp;&nbsp;&nbsp;Lakshmi Manasa Gundala<br>
 &nbsp;&nbsp;&nbsp;Partha Sarathy Boda<br>
+
+**2. Meeting agenda**<br>
+&nbsp;&nbsp;&nbsp;To discuss the Research Project Proposal on our topic Explainable Artificial Intelligence (XAI)<br>
+
+**3. Specific questions asked (and who asked them)**<br>
+**4. Specific answers given (and who gave them)**<br>
+**5.Action items: what have you decided you will show the client in your next meeting**<br>
+-We have decided to show the Research Project Proposal on our topic Explainable Artificial Intelligence (XAI) by next meeting.<br>
+
+**6.When is the next meeting (no more than two weeks away)**<br>
+-Next meeting will be on wednesday(05/22/2024)<br>
