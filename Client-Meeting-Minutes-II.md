@@ -14,10 +14,12 @@
 **3. Specific questions asked (and who asked them)**<br>
 &nbsp;&nbsp;&nbsp;-What is the total budget for your Project?(asked by Client)<br>
 &nbsp;&nbsp;&nbsp;-Do we really consider the potential risks in your project project?(asked by Client)<br>
+&nbsp;&nbsp;&nbsp;-How many objectives do you have in your Research Project?(asked by Client)<br>
 
 **4. Specific answers given (and who gave them)**<br>
 &nbsp;&nbsp;&nbsp;-Our Total budget is around $33500.(answer given by Srilatha)<br>
 &nbsp;&nbsp;&nbsp;-Yes especially when we are dealing with sensitive data with XAI, we need to have privacy and security for that data (answer given by partha sarathy boda)<br>
+&nbsp;&nbsp;&nbsp;-We have 3 objectives.(answer given by Vani)<br>
 
 **5.Action items: what have you decided you will show the client in your next meeting**<br>
 -We have decided to show the Research Project Proposal on our topic Explainable Artificial Intelligence (XAI) by next meeting.<br>
