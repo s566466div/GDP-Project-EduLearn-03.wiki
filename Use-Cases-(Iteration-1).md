@@ -69,4 +69,4 @@
 * System provides detailed progress information such as completed or pending lectures, assignments, and quizzes. <br>
 
 **Expected Output:** Progress tracker showing completed and pending tasks.<br>
-![Use Case Diagram](https://github.com/s566466div/GDP-Project-EduLearn-03/blob/main/images/usecase.png)
+![Use Case Diagram](https://github.com/s566466div/GDP-Project-EduLearn-03/blob/main/final_submission/demo/images/usecase.png)
