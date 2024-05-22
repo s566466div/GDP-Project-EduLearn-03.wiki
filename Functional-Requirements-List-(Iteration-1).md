@@ -23,5 +23,3 @@
 2.Modify or alter course materials without proper authorization from course instructors or administrators.<br>
 
 
-
-![chatuml-diagram (1)](https://github.com/s566466div/GDP-Project-EduLearn-03/assets/142924751/a72e3ed6-426e-4636-8527-2ef3303f478d)
