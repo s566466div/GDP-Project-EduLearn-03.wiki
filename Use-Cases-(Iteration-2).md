@@ -96,4 +96,4 @@
 
 **Expected Output:** Progress tracker showing completed and pending tasks.<br>
 
-![ER Diagram](https://github.com/s566466div/GDP-Project-EduLearn-03/blob/main/images/updatedUsecaselayout.png)
+![ER Diagram](https://github.com/s566466div/GDP-Project-EduLearn-03/blob/main/final_submission/demo/images/updatedUsecaselayout.png)
