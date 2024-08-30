@@ -4,7 +4,7 @@
 |**Software requirements specification (SRS) :** [Software requirements specification (SRS)](https://github.com/s566466div/GDP-Project-EduLearn-03/wiki/Software-requirements-specification-(SRS))|
 | **Iteration-1:** [Iteration-1 Page](https://github.com/s566466div/GDP-Project-EduLearn-03/wiki/Iteration-1) |
 | **Iteration-2:** [Iteration-2 Page](https://github.com/s566466div/GDP-Project-EduLearn-03/wiki/Iteration-2) |
-
+|**Week 2-Iteration Plan:**[Week 2-Iteration Plan Page](https://github.com/s566466div/GDP-Project-EduLearn-03/wiki/GDP-II-Iteration-Plan-Week-2)|
 
 
 
