@@ -7,7 +7,7 @@
      - Vani Battu
      - Sri Latha Yadala
 
-2. **Meeting Agenda?**
+2. **Meeting Agenda?**<br>
    To discuss the Week 2 Iteration Plan, review the tasks assigned to each member, and assess our progress on the project.
 
 3. **Specific questions asked (and who asked them)?**
@@ -24,7 +24,7 @@
    - Yes, I am working on storing information in the database. (answer given by Vani)
    - Yes, I am close to completing the registration functionality. (answer given by Sri Latha)
 
-5. **Action items: what have you decided you will show the client in your next meeting?**
+5. **Action items: what have you decided you will show the client in your next meeting?**<br>
    We have decided to present the completed tasks for Week 2 (which include the login and registration functionalities). Additionally, by sharing details about the remaining functionalities of the project, we will demonstrate our progress on each functionality.
 
 6. **When is the next meeting (no more than two weeks away)?**
