@@ -27,5 +27,5 @@
 5. **Action items: what have you decided you will show the client in your next meeting?**<br>
    We have decided to present the completed tasks for Week 2 (which include the login and registration functionalities). Additionally, by sharing details about the remaining functionalities of the project, we will demonstrate our progress on each functionality.
 
-6. **When is the next meeting (no more than two weeks away)?**
+6. **When is the next meeting (no more than two weeks away)?**<br>
    Within the next two weeks.
