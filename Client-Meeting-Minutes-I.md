@@ -8,7 +8,7 @@
 &nbsp;&nbsp;&nbsp;Lakshmi Manasa Gundala<br>
 &nbsp;&nbsp;&nbsp;Partha Sarathy Boda<br>
 **2. Meeting agenda**<br>
-&nbsp;&nbsp;&nbsp;To discuss the Problem Statement for Edulearn, as well as the Project requirements, Interface, Server Backend, and Security <br>&nbsp;&nbsp;&nbsp;requirements along with database.<br>
+&nbsp;&nbsp;&nbsp;To discuss the Problem Statement for Edulearn, as well as the Project requirements, Interface, Server Backend, and Security &nbsp;&nbsp;&nbsp;requirements along with database.<br>
 **3. Specific questions asked (and who asked them)**<br>
 &nbsp;&nbsp;&nbsp;-What is the need for this project, or what problems do you think are being faced?(asked by Client)<br>
 &nbsp;&nbsp;&nbsp;-What database are you going to use for your project?(asked by Client)<br>
