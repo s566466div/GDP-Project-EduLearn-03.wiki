@@ -1,8 +1,3 @@
-### EDU LEARN ITERATION PLAN- WEEK 04 (TEAM-03)
-
-**Github Link:** [https://github.com/s566466div/GDP-Project-EduLearn-03/wiki/Week-4:Iteration-Plan](https://github.com/s566466div/GDP-Project-EduLearn-03/wiki/Week-4:Iteration-Plan)
-
----
 
 #### 1. What tasks from the previous iteration plan did not get completed? Why did they not get completed?
 
