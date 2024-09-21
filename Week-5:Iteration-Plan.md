@@ -9,7 +9,7 @@ The tasks from the previous iteration plan that will be moved to this current pl
 
 1. **Sri Latha Yadala's tasks** related to completing the HTML and CSS for video lectures, reading materials, and assignments. These tasks were not completed in the previous iteration and will be carried forward.
    
-All other tasks from the previous iteration, such as Vani Battu’s course catalog search and filtering and Divya Bathala’s profile dashboard HTML, have been completed and are not carried forward.
+All other tasks from the previous iteration are completed
 
 
 
