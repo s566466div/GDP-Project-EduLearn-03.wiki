@@ -1,52 +1,31 @@
 
-#### 1. What tasks from the previous iteration plan did not get completed? Why did they not get completed?
+## Iteration Plan for Week 05
 
-The tasks that were not completed from the previous iteration include:
-- Developing the structure for the enrollment process.
-- Setting up the system to grant students access to course materials (only the HTML was done).
-- Completing the design of the course dashboard (only the HTML was finished).
+### Tasks from Previous Iteration that Were Not Completed
+- **Task**: HTML and CSS for video lectures, reading materials, and assignments (Sri Latha Yadala)
+  - **Reason**: Focus was on completing the quiz section. Work on video lectures, reading materials, and assignments is still in progress.
+The tasks from the previous iteration plan that will be moved to this current plan are:
+### Which tasks from the previous iteration plan will you move to this current plan?
 
-These tasks were delayed due to challenges with code implementation and prioritizing other tasks.
+1. **Sri Latha Yadala's tasks** related to completing the HTML and CSS for video lectures, reading materials, and assignments. These tasks were not completed in the previous iteration and will be carried forward.
+   
+All other tasks from the previous iteration, such as Vani Battu’s course catalog search and filtering and Divya Bathala’s profile dashboard HTML, have been completed and are not carried forward.
 
----
 
-#### 2. Which tasks from the previous iteration plan will you move to this current plan?
 
-The following tasks will be moved to the current iteration:
-- Developing the structure for the enrollment process.
-- Setting up the system to grant students access to course materials.
-- Completing the design of the course dashboard.
+### Assignment of Tasks for This Iteration
+| **Student**              | **Task**                                                                 | **Verification**                                                             |
+|--------------------------|-------------------------------------------------------------------------|-------------------------------------------------------------------------------|
+| **Vani Battu**            | Start optimizing the course catalog search and filtering options.        | Demonstrate optimized search and filter functions in the course catalog.     |
+| **Divya Bathala**         | Enhance the profile dashboard with additional UI elements and interactions. | Display updated profile dashboard with new UI features.                      |
+| **Sri Latha Yadala**      | Complete HTML and CSS for video lectures, reading materials, and assignments. | Show functional sections for video lectures, reading materials, and assignments. |
+| **Lakshmi Manasa Gundala**| Finalize CSS styling for the course dashboard, ensuring user-friendly design. | Display fully styled course dashboard with logical content organization.      |
+| **Partha Sarathy Boda**   | Complete back-end implementation for the course enrollment process.       | Demonstrate working course enrollment feature on the dashboard.               |
 
----
+### Concrete Plan for Demonstrating Completion
+- **Vani Battu**: Demonstrate the optimized course catalog with improved search and filtering.
+- **Divya Bathala**: Showcase the updated profile dashboard with enhanced UI elements.
+- **Sri Latha Yadala**: Present the completed sections for video lectures, reading materials, and assignments with HTML and CSS.
+- **Lakshmi Manasa Gundala**: Display the fully styled course dashboard with polished UI and content organization.
+- **Partha Sarathy Boda**: Show the working enrollment process, allowing students to browse and select courses.
 
-#### 3. Assignment of Tasks to Each Group Member
-
-| S.No | Group Member        | Task                                                                                      | Verification                                                        |
-|------|---------------------|-------------------------------------------------------------------------------------------|----------------------------------------------------------------------|
-| 1    | Vani Battu           | Work on the back-end implementation for course catalog search and filtering options.       | Display course catalog search and filtering options in the dashboard. |
-| 2    | Divya Bathala        | Work on the HTML for the profile dashboard.                                                | Display updated profile dashboard in the student dashboard.           |
-| 3    | Sri Latha Yadala     | Complete HTML and CSS for video lectures.                                                  | Develop and verify access to video lectures in the dashboard.         |
-| 4    | Lakshmi Manasa Gundala | Work on CSS styling for the course dashboard.                                               | Verify the CSS styling for UI/UX standards.                           |
-| 5    | Partha Sarathy Boda  | Work on the back-end implementation for the enrollment process.                            | Develop and verify course enrollment functionality.                   |
-
----
-
-#### 4. A Concrete Plan for Demonstrating Task Completion
-
-1. **Course Catalog Search and Filtering:**
-   - Provide a working demonstration of the course catalog search and filtering functionalities.
-   - Verification will involve testing various search terms and filters for proper functionality.
-
-2. **Enrollment Process:**
-   - Demonstrate the enrollment process structure using test cases to ensure correct handling, including edge cases.
-
-3. **Access to Course Materials:**
-   - Show that enrolled students can access all required course materials.
-   - Verification includes checking access rights and permissions for different user roles.
-
-4. **Course Dashboard:**
-   - Share a completed dashboard design, validated through a UI/UX review to ensure usability standards are met.
-
-5. **Progress Tracking:**
-   - Demonstrate the HTML code for tracking student progress, focusing on completed and pending tasks.
-   - Verification will include a review to confirm proper implementation and visual alignment.
