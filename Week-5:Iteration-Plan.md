@@ -7,7 +7,7 @@
 The tasks from the previous iteration plan that will be moved to this current plan are:
 ### Which tasks from the previous iteration plan will you move to this current plan?
 
-1. **Sri Latha Yadala's tasks** related to completing the HTML and CSS for video lectures, reading materials, and assignments. These tasks were not completed in the previous iteration and will be carried forward.
+1. Related to completing the HTML and CSS for video lectures, reading materials, and assignments. These tasks were not completed in the previous iteration and will be carried forward.
    
 All other tasks from the previous iteration are completed
 
@@ -23,9 +23,9 @@ All other tasks from the previous iteration are completed
 | **Partha Sarathy Boda**   | Complete back-end implementation for the course enrollment process.       | Demonstrate working course enrollment feature on the dashboard.               |
 
 ### Concrete Plan for Demonstrating Completion
-- **Vani Battu**: Demonstrate the optimized course catalog with improved search and filtering.
-- **Divya Bathala**: Showcase the updated profile dashboard with enhanced UI elements.
-- **Sri Latha Yadala**: Present the completed sections for video lectures, reading materials, and assignments with HTML and CSS.
-- **Lakshmi Manasa Gundala**: Display the fully styled course dashboard with polished UI and content organization.
-- **Partha Sarathy Boda**: Show the working enrollment process, allowing students to browse and select courses.
+- **Course Catalog Search and Filtering:**: Demonstrate the optimized course catalog with improved search and filtering.
+- **Progress Tracking**: Showcase the updated profile dashboard with enhanced UI elements.
+- **Access to Course Materials:**: Present the completed sections for video lectures, reading materials, and assignments with HTML and CSS.
+- **Course Dashboard:**: Display the fully styled course dashboard with polished UI and content organization.
+- **Enrollment Process:**: Show the working enrollment process, allowing students to browse and select courses.
 
