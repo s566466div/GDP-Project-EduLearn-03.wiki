@@ -15,8 +15,8 @@ All other tasks from the previous iteration are completed
 ### Assignment of Tasks for This Iteration
 | **Student**              | **Task**                                                                 | **Verification**                                                             |
 |--------------------------|-------------------------------------------------------------------------|-------------------------------------------------------------------------------|
-| **Vani Battu**            | Start optimizing the course catalog search and filtering options.        | Demonstrate optimized search and filter functions in the course catalog.     |
-| **Divya Bathala**         | Enhance the profile dashboard with additional UI elements and interactions. | Display updated profile dashboard with new UI features.                      |
+| **Vani Battu**            | Start working back-end implementation part for course catalog search and filtering options.      | Demonstrate optimized search and filter functions in the course catalog.     |
+| **Divya Bathala**         | Improve the profile dashboard by adding new design elements and making it more interactive. | Display updated profile dashboard with new UI features.                      |
 | **Sri Latha Yadala**      | Complete HTML and CSS for video lectures, reading materials, and assignments. | Show functional sections for video lectures, reading materials, and assignments. |
 | **Lakshmi Manasa Gundala**| Finalize CSS styling for the course dashboard, ensuring user-friendly design. | Display fully styled course dashboard with logical content organization.      |
 | **Partha Sarathy Boda**   | Complete back-end implementation for the course enrollment process.       | Demonstrate working course enrollment feature on the dashboard.               |
