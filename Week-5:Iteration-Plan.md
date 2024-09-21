@@ -2,14 +2,9 @@
 ## Iteration Plan for Week 05
 
 ### Tasks from Previous Iteration that Were Not Completed
-- **Task**: HTML and CSS for video lectures, reading materials, and assignments Focus was on completing the quiz section. Work on video lectures, reading materials, and assignments is still in progress.
-The tasks from the previous iteration plan that will be moved to this current plan are:
+The tasks from the previous iteration plan that were not completed include the HTML and CSS for video lectures, reading materials, and assignments. The focus was primarily on completing the quiz section, so work on the video lectures, reading materials, and assignments is still ongoing. 
 ### Which tasks from the previous iteration plan will you move to this current plan?
-
- - Related to completing the HTML and CSS for video lectures, reading materials, and assignments. These tasks were not completed in the previous iteration and will be carried forward.
-   
-All other tasks from the previous iteration are completed
-
+The tasks related to completing the HTML and CSS for video lectures, reading materials, and assignments will be moved to the current iteration plan. These tasks were not completed in the previous iteration and will be carried forward. All other tasks from the previous iteration have been completed.
 
 
 ### Assignment of Tasks for This Iteration
