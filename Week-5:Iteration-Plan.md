@@ -6,7 +6,7 @@
 The tasks from the previous iteration plan that will be moved to this current plan are:
 ### Which tasks from the previous iteration plan will you move to this current plan?
 
-1. Related to completing the HTML and CSS for video lectures, reading materials, and assignments. These tasks were not completed in the previous iteration and will be carried forward.
+ - Related to completing the HTML and CSS for video lectures, reading materials, and assignments. These tasks were not completed in the previous iteration and will be carried forward.
    
 All other tasks from the previous iteration are completed
 
