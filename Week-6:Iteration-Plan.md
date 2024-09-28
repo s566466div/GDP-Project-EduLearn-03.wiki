@@ -15,7 +15,7 @@
    | 5.   | Partha Sarathy Boda     | Continue working with Vani on the 500 error and ensure smooth front-end integration.| Confirm that back-end integration is functioning correctly with front-end features.      |
 
 4. **A concrete plan for demonstrating that every task has been completed.**  
-   - **Course Catalog:** Present the course catalog with working search and filter functions after resolving the 404 error.  
+   - **Course Catalog:** Present the course catalog with working search and filter functions after resolving the 500 error.  
    - **Profile Dashboard:** Showcase the profile dashboard, free of errors and with updated UI elements.  
    - **Course Materials:** Display the finalized CSS for video lectures, reading materials, and assignments.  
    - **Course Dashboard:** Provide a walkthrough of the fully adjusted course dashboard.  
