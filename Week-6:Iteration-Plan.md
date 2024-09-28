@@ -8,11 +8,11 @@
 
    | S.No | Group Member           | Task                                                                              | Verification                                                                           |
    |------|------------------------|-----------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|
-   | 1.   | Vani Battu              | Collaborate with Partha to troubleshoot and fix the 404 error in the course catalog.| Demonstrate the course catalog search and filter functions without errors.               |
-   | 2.   | Divya Bathala           | Fix the 505 error on the profile dashboard and implement final design adjustments.  | Show the fully functional profile dashboard without errors and enhanced UI features.    |
+   | 1.   | Vani Battu              | Collaborate with Partha to troubleshoot and fix the 500 error in the course catalog.| Demonstrate the course catalog search and filter functions without errors.               |
+   | 2.   | Divya Bathala           | Fix the 404 error on the profile dashboard and implement final design adjustments.  | Show the fully functional profile dashboard without errors and enhanced UI features.    |
    | 3.   | Sri Latha Yadala        | Complete CSS styling for video lectures, reading materials, and assignments.       | Present the finalized and responsive HTML/CSS sections for video lectures, reading materials, and assignments. |
    | 4.   | Lakshmi Manasa Gundala  | Implement final adjustments to the course dashboard.                               | Display the final version of the course dashboard with all enhancements and organizational improvements. |
-   | 5.   | Partha Sarathy Boda     | Continue working with Vani on the 404 error and ensure smooth front-end integration.| Confirm that back-end integration is functioning correctly with front-end features.      |
+   | 5.   | Partha Sarathy Boda     | Continue working with Vani on the 500 error and ensure smooth front-end integration.| Confirm that back-end integration is functioning correctly with front-end features.      |
 
 4. **A concrete plan for demonstrating that every task has been completed.**  
    - **Course Catalog:** Present the course catalog with working search and filter functions after resolving the 404 error.  
