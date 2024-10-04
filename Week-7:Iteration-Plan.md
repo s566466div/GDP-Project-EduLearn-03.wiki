@@ -14,14 +14,16 @@
 
 | **Group Member**          | **Task**                                                       | **Verification**                                                |
 |---------------------------|----------------------------------------------------------------|-----------------------------------------------------------------|
-| Vani Battu                 | No new task for this week; previous work completed.            | N/A                                                             |
-| Partha Sarathy Boda        | No new task for this week; previous work completed.            | N/A                                                             |
+| Vani Battu                 | Work on CSS styling and implement stepper methods for course enrollment.|Demonstrate CSS styling updates and stepper method functionality.                                                           |
+| Partha Sarathy Boda        | Work on CSS styling and implement stepper methods for course enrollment.      | Demonstrate CSS styling updates and stepper method functionality.                                                            |
 | Lakshmi Manasa Gundala     | Finalize the course dashboard's design and functionality.      | Present the fully functional and refined course dashboard.       |
 | Sri Latha Yadala           | Complete quizzes and course materials integration on the dashboard. | Demonstrate quizzes and course materials working on the dashboard. |
 | Divya Bathala              | Implement the overall learning progress feature for every course. | Show the learning progress tracking for each course.             |
 
 ## 4. Plan for Demonstrating Completion of Tasks
-- **Course Dashboard**: Lakshmi Manasa will present the final version of the course dashboard with all features fully implemented and operational.
-- **Quizzes and Course Materials**: Sri Latha will showcase the completed integration of quizzes and course materials on the course dashboard.
-- **Learning Progress**: Divya will demonstrate the functionality of the overall learning progress feature for every course, showing how progress is tracked for each user.
+-  **CSS Styling and Stepper Methods**: Vani Battu and Partha Sarathy will present the updated CSS styling and stepper method for course enrollment.
+-  **Course Dashboard**: Lakshmi Manasa will present the final version of the course dashboard with all features fully implemented and operational.
+-  **Quizzes and Course Materials**: Sri Latha will showcase the completed integration of quizzes and course materials on the course dashboard.
+-  **Learning Progress**: Divya will demonstrate the functionality of the overall learning progress feature for every course, showing how progress is tracked for each user.
+
 
