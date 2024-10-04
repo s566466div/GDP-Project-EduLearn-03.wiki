@@ -11,7 +11,7 @@
 |**Week 4-Iteration Plan:** [Week 4-Iteration Plan Page](https://github.com/s566466div/GDP-Project-EduLearn-03/wiki/Week-4:Iteration-Plan)|
 |**Week 5-Iteration Plan:** [Week 5-Iteration Plan Page](https://github.com/s566466div/GDP-Project-EduLearn-03/wiki/Week-5:Iteration-Plan)|
 |**Week 6-Iteration Plan:** [Week 6-Iteration Plan Page](https://github.com/s566466div/GDP-Project-EduLearn-03/wiki/Week-6:Iteration-Plan)|
-
+|**Week 7-Iteration Plan:** [Week 7-Iteration Plan Page](https://github.com/s566466div/GDP-Project-EduLearn-03/wiki/Week-7:Iteration-Plan)|
 
 
 
