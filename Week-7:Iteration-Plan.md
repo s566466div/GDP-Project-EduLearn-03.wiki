@@ -13,7 +13,7 @@ In the current plan, the focus will be on improving the course dashboard, finali
 | 1    | Vani Battu            | Building the CSS styling and working on stepper progress for the course enrollment.           | Show changes to stylistic elements in CSS and the stepper method.            |
 | 2    | Divya Bathala         | The overall learning progress feature should be done for every served course.                 | Illustrate the learning progress of each course.                             |
 | 3    | Sri Latha Yadala      | Complete quizzes and course materials integration on the dashboard.                           | Demonstrate quizzes and course materials working on the dashboard.           |
-| 4    | Lakshmi Manasa Gundala| Work on the course dashboard and incorporate the learning progress feature.                   | Demonstrate the improved and fully functional course dashboard.              |
+| 4    | Lakshmi Manasa Gundala| Work on the course dashboard and incorporate course content into the dashboard.                   | Demonstrate the improved and fully functional course dashboard.              |
 | 5    | Partha Sarathy Boda   | Continue CSS styling and develop stepper methods required for course registration.            | Illustrate styles added to the page with CSS and how to implement the stepper method. |
 
 ## 4. Concrete Plan for Task Demonstration
