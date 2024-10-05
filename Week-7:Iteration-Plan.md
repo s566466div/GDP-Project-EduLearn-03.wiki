@@ -1,7 +1,7 @@
 # Iteration Plan
 
 ## 1. What tasks from the previous iteration plan did not get completed? Why did they not get completed?
-All the tasks assigned during the preceding week were accomplished to the best of my abilities, with relatively few left undone. The reason for this is that every activity has been accomplished within the set timeframe to allow continuity the same week.
+All the tasks assigned during the preceding week were accomplished to the best of  abilities, with relatively few left undone. The reason for this is that every activity has been accomplished within the set timeframe to allow continuity the same week.
 
 ## 2. Which tasks from the previous iteration plan will you move to this current plan?
 In the current plan, the focus will be on improving the course dashboard, finalizing its functions and appearance. Additionally, work will be done to incorporate quizzes and course content into the dashboard. A major task will also be rolling out the learning progress feature to show the overall progress for each course.
