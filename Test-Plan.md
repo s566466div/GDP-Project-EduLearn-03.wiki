@@ -33,8 +33,6 @@ The purpose of this test plan is to verify that the Edu Learn application meets 
 | Access to Course Materials          | FR 6, FR 7, FR 8,FR 9 |
 | Learning Progress Tracker           | FR 10.1                               |
 
-
-#### Not to be Tested:
 #### Not to be Tested:
 | Feature Description                     | List of Functional Requirements               | Rationale                                      |
 |-----------------------------------------|----------------------------------------------|-----------------------------------------------|
@@ -49,10 +47,14 @@ The purpose of this test plan is to verify that the Edu Learn application meets 
 ### 7. Approach
 
 #### Required Tools:
-- **Unit Testing**: Jest or Mocha for backend functionalities.
-- **UI Testing**:  Cypress for testing front-end components.
-- **Security Testing**: OWASP ZAP for vulnerability scanning.
-- **Performance Testing**: Postman for API load testing.
+
+| Tool                | Purpose                                 | Link                                        |
+|---------------------|-----------------------------------------|---------------------------------------------|
+| **Postman**         | Performance Testing for API load testing | [Postman](https://www.postman.com/)        |
+| **ngrok**           | Exposing local servers to the internet for testing | [ngrok](https://ngrok.com/)                |
+| **Jest / Mocha**    | Unit Testing for backend functionalities | [Jest](https://jestjs.io/) / [Mocha](https://mochajs.org/)  |
+| **Cypress**         | UI Testing for front-end components     | [Cypress](https://www.cypress.io/)         |
+
 
 #### Methods:
 - **Unit Testing**: To validate individual components like registration, login.
