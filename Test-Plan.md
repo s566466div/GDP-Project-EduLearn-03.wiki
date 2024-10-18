@@ -17,8 +17,8 @@ The purpose of this test plan is to ensure the application meets functional requ
 - some functionalities are not fully completed it so can not implement the testing
 
 #### 5. References
-- [Project Charter Page](https://github.com/s566466div/GDP-Project-EduLearn-03/wiki/Project-Charter-(Iteration-1))  
-- [Functional Requirements List (Iteration 2) Page](https://github.com/s566466div/GDP-Project-EduLearn-03/wiki/Functional-Requirements-List-(Iteration-2))  
+- [Project Charter](https://github.com/s566466div/GDP-Project-EduLearn-03/wiki/Project-Charter-(Iteration-1))  
+- [Functional Requirements Documentation](https://github.com/s566466div/GDP-Project-EduLearn-03/wiki/Functional-Requirements-List-(Iteration-2))  
 
 ### 6. Functional Requirements
 
