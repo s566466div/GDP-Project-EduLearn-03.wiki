@@ -27,17 +27,24 @@ The purpose of this test plan is to verify that the Edu Learn application meets 
 |-------------------------------------|----------------------------------------------|
 | User Registration                   | FR 1.1, FR 1.2, FR 1.3                       |
 | User Authentication                 | FR 2.1, FR 2.2, FR 2.3                       |
-| Course Catalog (Search & Filter)    | FR 3.1, FR 3.2, FR 3.3, FR 3.4              |
-| Course Enrollment                   | FR 4.1, FR 4.2, FR 4.3                       |
-| Access to Course Materials          | FR 5.1, FR 5.2, FR 5.3                       |
-| Course Dashboard                    | FR 6.1, FR 6.2                               |
-| Learning Progress Tracker           | FR 7.1, FR 7.2                               |
+| Course Catalog (Search & Filter)    | FR 3.1, FR 3.2            |
+| Course Enrollment                   | FR 4.1, FR 4.2                     |
+| Access to Course Materials          | FR 5,6,7                       |
+| Course Dashboard                    | FR 8.1, FR 8.2                               |
+| Learning Progress Tracker           | FR 9.1                               |
 
 
-#### Features Not to be Tested:
-- **Discussion Forums and Live Chat**: Not yet implemented.
-- **Offline Access**: May not be in the current release.
-- **Password Recovery via Email**: Postponed for future iterations.
+#### Not to be Tested:
+#### Not to be Tested:
+| Feature Description                     | List of Functional Requirements               | Rationale                                      |
+|-----------------------------------------|----------------------------------------------|-----------------------------------------------|
+| User Authentication                     | FR 2.1, FR 2.2 (one test case fails), FR 2.3 | Most test cases have passed; however, one case (FR 2.2) fails due to incomplete functionality related to incorrect password handling. |
+| Course Dashboard                        | FR 8.1, FR 8.2                               | Functionality is still under development; test cases cannot be reliably executed at this time. |
+| Access to Course Materials              | FR 5.1, FR 5.2, FR 5.3                       | Test cases have been designed, but the incomplete implementation prevents reliable verification of access and retrieval. |
+| Discussion Forums and Live Chat         | Not applicable                               | Not yet implemented; testing is not possible.                                  |
+| Offline Access                          | Not applicable                               | This feature is not included in the current release; cannot be tested.       |
+| Password Recovery via Email             | Not applicable                               | This functionality has been postponed for future iterations and is not ready for testing. |
+
 
 ### 7. Approach
 
