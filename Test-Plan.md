@@ -38,7 +38,7 @@ The purpose of this test plan is to verify that the Edu Learn application meets 
 |-----------------------------------------|----------------------------------------------|-----------------------------------------------|
 | User Authentication                     | FR 2.1, FR 2.2 (one test case fails), FR 2.3 | Most test cases have passed; however, one case (FR 2.2) fails due to incomplete functionality related to role based login. |
 | Course Dashboard                        | FR 5.1                               | Functionality is still under development; test cases cannot be reliably executed at this time. |
-| Access to Course Materials              |  FR 6, FR 7, FR 8,FR 9                       | Test cases have been designed, but the incomplete implementation prevents reliable verification of access and retrieval. |
+| Access to Course Materials              |  FR 6.1, FR 7.1, FR 8.1,FR 9.1                       | Test cases have been designed, but the incomplete implementation prevents reliable verification of access and retrieval. |
 | Discussion Forums and Live Chat         | Not applicable                               | Not yet implemented; testing is not possible.                                  |
 | Offline Access                          | Not applicable                               | This feature is not included in the current release; cannot be tested.       |
 | Password Recovery via Email             | Not applicable                               | This functionality has been postponed for future iterations and is not ready for testing. |
