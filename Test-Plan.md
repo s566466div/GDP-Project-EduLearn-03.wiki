@@ -2,34 +2,37 @@
 ### EDU LEARN
 ### Last updated: 10/7/2024
 #### 1. Introduction
-This document outlines the testing strategy for the Edu Learn application, detailing the test cases, test data requirement and test scenarios.
+This document outlines the testing strategy for the Edu Learn web application, detailing test cases, data requirements, and scenarios for its key functionalities.
 
 #### 2. Purpose of the Document
-The purpose of this test plan is to ensure the application meets functional requirements, verifying that user registration, authentication, course catalog, course dashboard ,course enrollment, and course material access work as expected.
+The purpose of this test plan is to verify that the Edu Learn application meets its functional requirements, ensuring the proper functioning of user registration, authentication, course catalog search and filtering options, course enrollment, access to course materials, course dashboard and progress tracking features. 
 
 #### 3. Summary of the Goals of the Test Plan
 - Validate user registration and login functionalities for both students and instructors.
-- Ensure the course catalog, course dashboard and course enrollment processes are functional and intuitive.
-- Test the access to course materials (videos, reading content, quizzes and assignments).
-- Verify overall system performance and responsiveness.
+- Ensure the course catalog search and filter work properly.
+- Test the course enrollment process, ensuring users can browse, select, and enroll in courses.
+- Verify that enrolled students can access course materials and track their progress.
+- Evaluate system performance and overall usability.
 
 #### 4. Constraints
-- some functionalities are not fully completed it so can not implement the testing
-
+- Authentication, course dashboard, and access to course materials are still under development and cannot be fully tested at this stage.
 #### 5. References
 - [Project Charter](https://github.com/s566466div/GDP-Project-EduLearn-03/wiki/Project-Charter-(Iteration-1))  
 - [Functional Requirements Documentation](https://github.com/s566466div/GDP-Project-EduLearn-03/wiki/Functional-Requirements-List-(Iteration-2))  
 
 ### 6. Functional Requirements
 
-#### Features to be Tested:
-- **User Registration** (students and instructors)
-- **User Authentication**
-- **Course Catalog Search and Filter**
-- **Course Enrollment**
-- **Access to Course Materials (videos, reading, quizzes)**
-- **Course Dashboard for Navigation**
-- **Learning Progress Tracker**
+#### to be tested:
+| Feature Description                 | List of Functional Requirements               |
+|-------------------------------------|----------------------------------------------|
+| User Registration                   | FR 1.1, FR 1.2, FR 1.3                       |
+| User Authentication                 | FR 2.1, FR 2.2, FR 2.3                       |
+| Course Catalog (Search & Filter)    | FR 3.1, FR 3.2, FR 3.3, FR 3.4              |
+| Course Enrollment                   | FR 4.1, FR 4.2, FR 4.3                       |
+| Access to Course Materials          | FR 5.1, FR 5.2, FR 5.3                       |
+| Course Dashboard                    | FR 6.1, FR 6.2                               |
+| Learning Progress Tracker           | FR 7.1, FR 7.2                               |
+
 
 #### Features Not to be Tested:
 - **Discussion Forums and Live Chat**: Not yet implemented.
