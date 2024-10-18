@@ -1,26 +1,24 @@
 ### Test Plan
-
+### EDU LEARN
+### Last updated: 10/7/2024
 #### 1. Introduction
-This document outlines the testing strategy for the application, detailing the testing approach, scope, and deliverables.
+This document outlines the testing strategy for the Edu Learn application, detailing the test cases, test data requirement and test scenarios.
 
 #### 2. Purpose of the Document
-The purpose of this test plan is to ensure the application meets functional and non-functional requirements, verifying that user registration, authentication, course enrollment, and course material access work as expected.
+The purpose of this test plan is to ensure the application meets functional requirements, verifying that user registration, authentication, course catalog, course dashboard ,course enrollment, and course material access work as expected.
 
 #### 3. Summary of the Goals of the Test Plan
 - Validate user registration and login functionalities for both students and instructors.
-- Ensure the course catalog and enrollment processes are functional and intuitive.
-- Test the access to course materials (videos, reading content, assignments).
-- Confirm security measures for protecting user data and course materials.
+- Ensure the course catalog, course dashboard and course enrollment processes are functional and intuitive.
+- Test the access to course materials (videos, reading content, quizzes and assignments).
 - Verify overall system performance and responsiveness.
 
 #### 4. Constraints
-- Some features (e.g., enhanced user engagement, offline access) may not be implemented within the initial testing cycle.
-- Testing may be limited by third-party video streaming services.
+- some functionalities are not fully completed it so can not implement the testing
 
 #### 5. References
-- Functional Requirements Document (FRD)
-- Design Specifications
-- User Stories
+- [Project Charter Page](https://github.com/s566466div/GDP-Project-EduLearn-03/wiki/Project-Charter-(Iteration-1))  
+- [Functional Requirements List (Iteration 2) Page](https://github.com/s566466div/GDP-Project-EduLearn-03/wiki/Functional-Requirements-List-(Iteration-2))  
 
 ### 6. Functional Requirements
 
