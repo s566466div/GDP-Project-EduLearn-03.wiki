@@ -60,37 +60,13 @@ The purpose of this test plan is to verify that the Edu Learn application meets 
 - **Unit Testing**: To validate individual components like registration, login.
 - **Black Box Testing**: Focus on system behavior without looking at code.
 - **UI Testing**: Ensure UI consistency and functionality.
-- **Security Testing**: To ensure encryption and access control.
 
 ### 8. Test Deliverables
 
-For each functional requirement, testing will include:
+#### Registration Functionality
 
-- **User Registration:**
-  - *Test cases*: Register valid/invalid users, duplicate accounts, missing data.
-  - *Pass/Fail Criteria*: Successful registration with valid data, error messages for invalid inputs.
-
-- **User Authentication:**
-  - *Test cases*: Correct credentials, incorrect passwords, account lockout.
-  - *Pass/Fail Criteria*: Correct credentials grant access, incorrect denies access.
-
-- **Course Catalog Search and Filter:**
-  - *Test cases*: Searching by keyword, filtering by category, invalid filters.
-  - *Pass/Fail Criteria*: Correct course results displayed based on input.
-
-- **Course Enrollment:**
-  - *Test cases*: Enroll in available courses, handle over-enrollment, unenroll scenarios.
-  - *Pass/Fail Criteria*: Successful enrollment, user notified of any issues.
-
-- **Course Materials Access:**
-  - *Test cases*: Access to video, reading material, assignments.
-  - *Pass/Fail Criteria*: Materials display correctly and are downloadable.
-
-- **Course Dashboard:**
-  - *Test cases*: Check dashboard for enrolled courses, verify navigation.
-  - *Pass/Fail Criteria*: Courses are organized and accessible.
-
-- **Learning Progress Tracker:**
-  - *Test cases*: Completed/pending tasks display, percentage calculations.
-  - *Pass/Fail Criteria*: Progress updates accurately.
-
+| Requirement | Test Case Description                                         | Test Type | Completed                              |
+|-------------|--------------------------------------------------------------|-----------|----------------------------------------|
+| FR 1.1      | Test the Registration Functionality with valid data          | Unit      | [Test Cases Spreadsheet](https://nwmissouri-my.sharepoint.com/:x:/r/personal/s566466_nwmissouri_edu/_layouts/15/Doc.aspx?sourcedoc=%7BCE6ECFB1-6D48-4F9D-945B-82B183B04455%7D&file=Testcases_Team-03_EduLearn.xlsx&fromShare=true&action=default&mobileredirect=true) |
+| FR 1.2      | Test the Registration Functionality with invalid email/password | Unit      | [Test Cases Spreadsheet](https://nwmissouri-my.sharepoint.com/:x:/r/personal/s566466_nwmissouri_edu/_layouts/15/Doc.aspx?sourcedoc=%7BCE6ECFB1-6D48-4F9D-945B-82B183B04455%7D&file=Testcases_Team-03_EduLearn.xlsx&fromShare=true&action=default&mobileredirect=true) |
+| FR 1.3      | Test the Registration Functionality with all fields empty    | Unit | [Test Cases Spreadsheet](https://nwmissouri-my.sharepoint.com/:x:/r/personal/s566466_nwmissouri_edu/_layouts/15/Doc.aspx?sourcedoc=%7BCE6ECFB1-6D48-4F9D-945B-82B183B04455%7D&file=Testcases_Team-03_EduLearn.xlsx&fromShare=true&action=default&mobileredirect=true) |
