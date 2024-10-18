@@ -30,7 +30,7 @@ The purpose of this test plan is to verify that the Edu Learn application meets 
 | Course Catalog (Search & Filter)    | FR 3.1, FR 3.2            |
 | Course Enrollment                   | FR 4.1, FR 4.2                     |
 | Course Dashboard                    | FR 5.1                              |
-| Access to Course Materials          | FR 6, FR 7, FR 8,FR 9 |
+| Access to Course Materials          | FR 6.1, FR 7.1, FR 8.1,FR 9.1 |
 | Learning Progress Tracker           | FR 10.1                               |
 
 #### Not to be Tested:
@@ -63,17 +63,50 @@ The purpose of this test plan is to verify that the Edu Learn application meets 
 
 ### 8. Test Deliverables
 
-#### Registration Functionality
+#### Registration 
 
 | Requirement | Test Case Description                                         | Test Type | Completed                              |
 |-------------|--------------------------------------------------------------|-----------|----------------------------------------|
 | FR 1.1      | Test the Registration Functionality with valid data          | Unit      | [Test Cases Spreadsheet](https://nwmissouri-my.sharepoint.com/:x:/r/personal/s566466_nwmissouri_edu/_layouts/15/Doc.aspx?sourcedoc=%7BCE6ECFB1-6D48-4F9D-945B-82B183B04455%7D&file=Testcases_Team-03_EduLearn.xlsx&fromShare=true&action=default&mobileredirect=true) |
 | FR 1.2      | Test the Registration Functionality with invalid email/password | Unit      | [Test Cases Spreadsheet](https://nwmissouri-my.sharepoint.com/:x:/r/personal/s566466_nwmissouri_edu/_layouts/15/Doc.aspx?sourcedoc=%7BCE6ECFB1-6D48-4F9D-945B-82B183B04455%7D&file=Testcases_Team-03_EduLearn.xlsx&fromShare=true&action=default&mobileredirect=true) |
 | FR 1.3      | Test the Registration Functionality with all fields empty    | Unit | [Test Cases Spreadsheet](https://nwmissouri-my.sharepoint.com/:x:/r/personal/s566466_nwmissouri_edu/_layouts/15/Doc.aspx?sourcedoc=%7BCE6ECFB1-6D48-4F9D-945B-82B183B04455%7D&file=Testcases_Team-03_EduLearn.xlsx&fromShare=true&action=default&mobileredirect=true) |
-#### Login Functionality
+#### Login 
 
 | Requirement | Test Case Description                                         | Test Type | Completed                              |
 |-------------|--------------------------------------------------------------|-----------|----------------------------------------|
 | FR 2.1      | Test login functionality with valid credentials for "Student" role | Unit      | [Test Cases Spreadsheet](https://nwmissouri-my.sharepoint.com/:x:/r/personal/s566466_nwmissouri_edu/_layouts/15/Doc.aspx?sourcedoc=%7BCE6ECFB1-6D48-4F9D-945B-82B183B04455%7D&file=Testcases_Team-03_EduLearn.xlsx&fromShare=true&action=default&mobileredirect=true) |
 | FR 2.2      | Test login functionality with valid credentials but incorrect role selection | Unit      | [Test Cases Spreadsheet](https://nwmissouri-my.sharepoint.com/:x:/r/personal/s566466_nwmissouri_edu/_layouts/15/Doc.aspx?sourcedoc=%7BCE6ECFB1-6D48-4F9D-945B-82B183B04455%7D&file=Testcases_Team-03_EduLearn.xlsx&fromShare=true&action=default&mobileredirect=true) |
 | FR 2.3      | Test login functionality with empty User ID and Password     | Unit      | [Test Cases Spreadsheet](https://nwmissouri-my.sharepoint.com/:x:/r/personal/s566466_nwmissouri_edu/_layouts/15/Doc.aspx?sourcedoc=%7BCE6ECFB1-6D48-4F9D-945B-82B183B04455%7D&file=Testcases_Team-03_EduLearn.xlsx&fromShare=true&action=default&mobileredirect=true) |
+#### Course catalog with Search and filtering options
+
+| Requirement | Test Case Description                                          | Test Type | Completed                              |
+|-------------|---------------------------------------------------------------|-----------|----------------------------------------|
+| FR 3.1      | Test course search functionality in the course catalog       | Unit      | [Test Cases Spreadsheet](https://nwmissouri-my.sharepoint.com/:x:/r/personal/s566466_nwmissouri_edu/_layouts/15/Doc.aspx?sourcedoc=%7BCE6ECFB1-6D48-4F9D-945B-82B183B04455%7D&file=Testcases_Team-03_EduLearn.xlsx&fromShare=true&action=default&mobileredirect=true)            |
+| FR 3.2      | Test course search functionality with filtering options       | Unit      | [Test Cases Spreadsheet](https://nwmissouri-my.sharepoint.com/:x:/r/personal/s566466_nwmissouri_edu/_layouts/15/Doc.aspx?sourcedoc=%7BCE6ECFB1-6D48-4F9D-945B-82B183B04455%7D&file=Testcases_Team-03_EduLearn.xlsx&fromShare=true&action=default&mobileredirect=true)            |
+#### Course Enrollment 
+
+| Requirement | Test Case Description                                          | Test Type | Completed                              |
+|-------------|---------------------------------------------------------------|-----------|----------------------------------------|
+| FR 4.1      | Test the enrollment functionality in Edu-Learn web application | Unit      | [Test Cases Spreadsheet](https://nwmissouri-my.sharepoint.com/:x:/r/personal/s566466_nwmissouri_edu/_layouts/15/Doc.aspx?sourcedoc=%7BCE6ECFB1-6D48-4F9D-945B-82B183B04455%7D&file=Testcases_Team-03_EduLearn.xlsx&fromShare=true&action=default&mobileredirect=true)            |
+| FR 4.2      | Test the ability to view course details without enrolling     | Unit      | [Test Cases Spreadsheet](https://nwmissouri-my.sharepoint.com/:x:/r/personal/s566466_nwmissouri_edu/_layouts/15/Doc.aspx?sourcedoc=%7BCE6ECFB1-6D48-4F9D-945B-82B183B04455%7D&file=Testcases_Team-03_EduLearn.xlsx&fromShare=true&action=default&mobileredirect=true)            |
+#### Course Dashboard 
+
+| Requirement | Test Case Description                                          | Test Type | Completed                              |
+|-------------|---------------------------------------------------------------|-----------|----------------------------------------|
+| FR 5.1      | Test the course dashboard functionality in Edu-Learn web application | Unit      | [Test Cases Spreadsheet](https://nwmissouri-my.sharepoint.com/:x:/r/personal/s566466_nwmissouri_edu/_layouts/15/Doc.aspx?sourcedoc=%7BCE6ECFB1-6D48-4F9D-945B-82B183B04455%7D&file=Testcases_Team-03_EduLearn.xlsx&fromShare=true&action=default&mobileredirect=true)            |
+
+#### Access to Course Materials
+
+| Requirement | Test Case Description                                       | Test Type | Completed                             |
+|-------------|------------------------------------------------------------|-----------|---------------------------------------|
+| FR 6.1      | Test the reading materials functionality in Edu-Learn web application | Unit      | [Test Cases Spreadsheet](https://nwmissouri-my.sharepoint.com/:x:/r/personal/s566466_nwmissouri_edu/_layouts/15/Doc.aspx?sourcedoc=%7BCE6ECFB1-6D48-4F9D-945B-82B183B04455%7D&file=Testcases_Team-03_EduLearn.xlsx&fromShare=true&action=default&mobileredirect=true)          |
+| FR 7.1      | Test the assignment functionality in Edu-Learn web application | Unit      | [Test Cases Spreadsheet](https://nwmissouri-my.sharepoint.com/:x:/r/personal/s566466_nwmissouri_edu/_layouts/15/Doc.aspx?sourcedoc=%7BCE6ECFB1-6D48-4F9D-945B-82B183B04455%7D&file=Testcases_Team-03_EduLearn.xlsx&fromShare=true&action=default&mobileredirect=true)          |
+| FR 8.1      | Test the quizzes functionality in Edu-Learn web application | Unit      | [Test Cases Spreadsheet](https://nwmissouri-my.sharepoint.com/:x:/r/personal/s566466_nwmissouri_edu/_layouts/15/Doc.aspx?sourcedoc=%7BCE6ECFB1-6D48-4F9D-945B-82B183B04455%7D&file=Testcases_Team-03_EduLearn.xlsx&fromShare=true&action=default&mobileredirect=true)          |
+| FR 9.1     | Test the video lectures functionality in Edu-Learn web application | Unit      | [Test Cases Spreadsheet](https://nwmissouri-my.sharepoint.com/:x:/r/personal/s566466_nwmissouri_edu/_layouts/15/Doc.aspx?sourcedoc=%7BCE6ECFB1-6D48-4F9D-945B-82B183B04455%7D&file=Testcases_Team-03_EduLearn.xlsx&fromShare=true&action=default&mobileredirect=true)          |
+#### Progress Tracker
+
+| Requirement | Test Case Description                                           | Test Type | Completed                             |
+|-------------|----------------------------------------------------------------|-----------|---------------------------------------|
+| FR 10.1     | Test the overall learning progress in Edu-Learn web application | Unit      | [Test Cases Spreadsheet](https://nwmissouri-my.sharepoint.com/:x:/r/personal/s566466_nwmissouri_edu/_layouts/15/Doc.aspx?sourcedoc=%7BCE6ECFB1-6D48-4F9D-945B-82B183B04455%7D&file=Testcases_Team-03_EduLearn.xlsx&fromShare=true&action=default&mobileredirect=true)          |
+
+
