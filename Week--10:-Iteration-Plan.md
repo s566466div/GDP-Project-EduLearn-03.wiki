@@ -1,6 +1,6 @@
 # Iteration plan - 10 
 ## 1. Tasks from the Previous Iteration
-- **Completed**: All tasks from previous week are completed except for two:
+- **Completed**: All tasks from previous week are completed except for:
   - The individual course progress feature couldn't be completed due to the lack of assignment integration into the project.
   - User access features for the course dashboard encountered a backend error that needs resolution.
   - Unit testing from the previous week is partially done.
