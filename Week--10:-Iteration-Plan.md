@@ -1,6 +1,6 @@
 # Iteration plan - 10 
 ## 1. Tasks from the Previous Iteration
-- **Completed**: All tasks from previous week are completed except the individual course progress feature couldn't be completed due to the lack of assignment integration into the project, User access features for the course dashboard encountered a backend error that needs resolution, Unit testing from the previous week is partially done ( 2 more functionalities remaining).
+  All tasks from previous week are completed except the individual course progress feature couldn't be completed due to the lack of assignment integration into the project, User access features for the course dashboard encountered a backend error that needs resolution, Unit testing from the previous week is partially done ( 2 more functionalities remaining).
 
 ## 2. Current Plan Focus:
    This week focus is on fixing the backend error preventing user access to the course dashboard, ensuring users can view and interact with their course details and ensure enrolled students can access video lectures and assignments seamlessly, providing complete access to all course-related resources and content.
