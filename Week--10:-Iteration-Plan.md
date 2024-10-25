@@ -11,11 +11,11 @@
 
 | S.No | Group Member           | Task                                                                 | Verification                                                                 |
 |------|------------------------|----------------------------------------------------------------------|------------------------------------------------------------------------------|
-| 1    | Sri Latha Yadala        | Grant enrolled students access to all course materials (lectures, assignments). | Demonstrate that all course materials are accessible to enrolled students.   |
-| 2    | Vani Battu              | Solve the backend error encountered in user access features for the course dashboard. | Show successful error resolution and working user access features.            |
-| 3    | Lakshmi Manasa Gundala  | Test and verify the implemented user access feature to ensure no further issues occur. | Present a functional user access dashboard without backend issues.            |
+| 1    | Sri Latha Yadala        | Start working on video lectures front end part | Demonstrate that all course materials are accessible to enrolled students.   |
+| 2    | Vani Battu              | Start working on assignments front end part. | Show successful error resolution and working user access features.            |
+| 3    | Lakshmi Manasa Gundala  | Solve the backend error encountered in user access features for the course dashboard. | Present a functional user access dashboard without backend issues.            |
 | 4    | Partha Sarathy Boda     | Develop unit test cases for the newly integrated assignments to ensure proper functionality. | Demonstrate unit test results and identify any issues with assignment integration. |
-| 5    | Divya Bathala           | Integrate assignments into the project and complete the overall learning progress feature. | Show that individual course progress, including assignments, is tracked properly. |
+| 5    | Divya Bathala           | Complete the individual grading once the assignments part is done. | Show that individual course progress, including assignments, is tracked properly. |
 
 ## 4. Concrete Plan for Task Demonstration
 - **Course Materials Access**: Showcase that all enrolled students can access video lectures, assignments, and other materials.
