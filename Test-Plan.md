@@ -1,6 +1,6 @@
 ### Test Plan
 ### EDU LEARN
-### Last updated: 10/7/2024
+### Last updated: 10/17/2024
 #### 1. Introduction
 This document outlines the testing strategy for the Edu Learn web application, detailing test cases, data requirements, and scenarios for its key functionalities.
 
