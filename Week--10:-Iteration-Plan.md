@@ -12,7 +12,8 @@
 
 | S.No | Group Member           | Task                                                                 | Verification                                                                 |
 |------|------------------------|----------------------------------------------------------------------|------------------------------------------------------------------------------|
-| 1    | Sri Latha Yadala        | Develop the Frontend for Video Lectures | Demonstrate that all course materials are accessible to enrolled students.   || 2    | Vani Battu              | Develop the Frontend for Assignments , ensure assignments are user-friendly for all enrolled students. |  Demonstrate that assignments are accessible to enrolled students.|          |
+| 1    | Sri Latha Yadala        | Develop the Frontend for Video Lectures | Demonstrate that all course materials are accessible to enrolled students.|
+| 2    | Vani Battu              | Develop the Frontend for Assignments , ensure assignments are user-friendly for all enrolled students. |  Demonstrate that assignments are accessible to enrolled students.|          |
 | 3    | Lakshmi Manasa Gundala  | Solve the backend error encountered in user access features for the course dashboard. | Present a functional user access dashboard without backend issues.            |
 | 4    | Partha Sarathy Boda     | Focus on backend development for assignments integration, ensuring smooth data handling and feature support. |Demonstrate assignments functionality and identify any issues with assignment integration.|
 | 5    | Divya Bathala           | Continue unit testing from the previous week, including validating functionality for assignments and tracking individual course progress.| Demonstrate unit test results .|
