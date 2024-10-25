@@ -1,98 +1,99 @@
+# Use Cases
+#### Use case 1:User Registration
+**Goal:** As a new user (Student or Instructor), I want to securely register for an account on the platform.<br>
+**Input:**
+* User navigates to the registration page. 
+* User provides personal information such as name, email, and password.<br>
 
-### **EduLearn User Documentation**
+**System Interactions:**
+* System validates the provided information. 
+* If validation is successful, the system creates a new user account. 
+* If validation fails or there are errors, the system displays appropriate error messages. <br>
 
-**Team:** Team 03  
-**Members:** Vani Battu, Divya Bathala, Sri Latha Yadala, Lakshmi Manasa Gundala, Partha Sarathy Boda
+**Expected Output:** Confirmation of successful registration or error messages for unsuccessful registration attempts.
+#### Use Case 2: User Authentication
+**Goal:** As a registered user (Student or Instructor), I want to securely authenticate myself to access the platform.<br>
+**Input:**
+* User navigates to the login page. 
+* User enters their username (email) and password.
 
----
+**System Interactions:**
+* System validates the credentials. 
+* If credentials are valid, system grants access to the user's account.
+* If credentials are invalid, system displays an error message. <br>
 
-### **Table of Contents**
-1. **Introduction**
-2. **Use Case 1: How to Register for EduLearn**
-3. **Use Case 2: How to Enroll in a Course**
-4. **Use Case 3: How to Track Course Progress**
-5. **Use Case 4: How to Access Quizzes and Course Materials**
-6. **Conclusion**
-7. **Wiki URL**
+**Expected Output:** Successful login, granting access to user's profile  or error message for invalid credentials.
 
----
+#### Use Case 3: Course Catalog
+**Goal:** As a student, I want to browse available courses and view detailed information about courses.<br>
+**Input:**
+* Student navigates to the course catalog.
+* Student utilizes search and filtering options to find courses matching their interests or requirements.
+* Student clicks on a course to view detailed information.
 
-### **1. Introduction**
+**System Interactions:**
+* System presents a list of available courses with relevant details such as title and description.
+* Student can click on a course to view more detailed information.
+* System provides options for sorting and filtering courses based on criteria like subject or discipline.<br>
 
-Welcome to the EduLearn platform, a user-friendly tool designed to help students and instructors interact with courses and track progress. This guide provides step-by-step instructions for some of the most common actions you will perform on EduLearn.
+**Expected Output:** Student interacts with the course catalog, viewing detailed information about available courses.
 
-### **2. Use Case 1: How to Register for EduLearn**
+#### Use Case 4: Browse and Enroll in Courses
+**Goal:** As a student, I want to browse available courses and enroll in courses that I am interested in.<br>
+**Input:**
+* Student navigates to the course catalog.
+* Student browses available courses or uses search and filtering options to find specific courses.
+* Students go through course information across various subjects and disciplines.<br>
 
-To start using EduLearn, you need to create an account by following these steps:
+**System Interactions:** 
+* If satisfied, Student enrolls in the course.
+* Student receives confirmation of successful enrollment.<br>
 
-1. Navigate to the EduLearn homepage.
-2. Click the **"Register"** button located in the top right corner.
-   - ![Register Button](path/to/register-button.png)
-3. Fill out the registration form with the required information (name, email, password, etc.).
-4. Agree to the terms and conditions, then click **"Submit"**.
-   - ![Registration Form](path/to/registration-form.png)
-5. After successful registration, you will receive a confirmation email. Click the link in the email to verify your account.
+**Expected Output:** Successful enrollment of courses.
+#### Use Case 5:Course Dashboard
+**Goal:** As a student, I want to interact with a user-friendly course dashboard that logically organizes course content for easy navigation.<br>
+**Input:**
+* Student accesses the course dashboard for the enrolled course.<br>
+* Student navigates through different sections of the dashboard.<br>
 
----
+**System Interactions:** 
+* System displays a organized course dashboard.<br>
+* Student clicks on various sections to access course materials and track progress.<br>
 
-### **3. Use Case 2: How to Enroll in a Course**
+**Expected Output:** Student interacts with a logically organized course dashboard, facilitating easy navigation and access to course content.
+#### Use Case 6: Access Course Content
+**Goal:** As an enrolled student, I want to access course materials such as video lectures, reading materials, assignments, and quizzes.<br>
+**Input:**
+* Student selects the enrolled course they want to access.
+* Student selects a specific item (video lecture, reading material, assignment, quiz) to view.<br>
 
-Once registered, you can browse and enroll in courses:
+**System Interactions:** 
+* System presents the course dashboard with video lectures, reading materials, assignments, and quizzes.
+* System retrieves and displays the selected content.
+* Student interacts with the content as needed. <br>
 
-1. Log in to your EduLearn account.
-2. Navigate to the **"Courses"** section from the top menu.
-   - ![Courses Tab](path/to/courses-tab.png)
-3. Browse through available courses or use the search bar to find a specific course.
-4. Select a course by clicking on its title.
-5. On the course page, click **"Enroll"** at the bottom.
-   - ![Enroll Button](path/to/enroll-button.png)
-6. You will now see the course listed under your **"My Courses"** section on the dashboard.
+**Expected Output:** Student will be able able to access all the course content.
+#### Use Case 7: Complete quizzes and assignments.
+**Goal:** As a student, I want to complete quizzes and assignments to assess my learning progress.<br>
+**Input:**
+* Student navigates to the course dashboard.
+* Student selects the quiz or assignment they want to complete. <br>
 
----
+**System Interactions:** 
+* Student completes the quiz or assignment.
+* System evaluates the user's responses and provides feedback.
+* System updates user progress based on completed quizzes and assignments. <br>
 
-### **4. Use Case 3: How to Track Course Progress**
+**Expected Output:** Student will be able to complete Quizzes and Assignments.
+#### Use Case 8: Progress Tracker
+**Goal:** As a student, I want to track my overall learning progress, showing completed and pending tasks.<br>
+**Input:**
+* Student can click on a specific course to view detailed progress information.<br>
 
-After enrolling in a course, you can track your progress:
+**System Interactions:** 
+* System displays a summary of completed tasks and pending tasks for each enrolled course.
+* System provides detailed progress information such as completed or pending lectures, assignments, and quizzes. <br>
 
-1. Log in to your EduLearn account and navigate to **"My Dashboard"**.
-2. Under the **"My Courses"** section, click on the course you wish to check.
-   - ![My Courses](path/to/my-courses.png)
-3. You will see a progress bar that shows your current completion rate for the course.
-4. Click on the **"Progress"** tab to view detailed statistics, such as completed quizzes, assignments, and lecture materials.
-   - ![Progress Tab](path/to/progress-tab.png)
+**Expected Output:** Progress tracker showing completed and pending tasks.<br>
 
----
-
-### **5. Use Case 4: How to Access Quizzes and Course Materials**
-
-You can easily access quizzes and materials for your enrolled courses:
-
-1. Go to the course page under **"My Courses"**.
-2. Navigate to the **"Materials"** section where you'll find video lectures, reading materials, and quizzes.
-3. To take a quiz, click on the **"Quizzes"** tab, select a quiz, and start answering the questions.
-   - ![Quizzes Tab](path/to/quizzes-tab.png)
-4. To view lecture videos or other materials, click on the respective icons in the **"Materials"** section.
-   - ![Lecture Videos](path/to/lecture-videos.png)
-
----
-
-### **6. Conclusion**
-
-This guide covers the main features of EduLearn, including account registration, course enrollment, tracking progress, and accessing course materials. We hope this documentation helps you navigate the platform with ease.
-
-For further assistance, feel free to reach out to our support team.
-
----
-
-### **7. Wiki URL**
-
-You can find more detailed documentation and support on our project Wiki:  
-**[EduLearn Documentation Wiki](https://your-wiki-url.com)**
-
----
-
-### **Additional Tips**
-- When taking screenshots, make sure they are clear and highlight important areas like buttons, tabs, or forms.
-- For the **Wiki URL**, if you are using GitHub, you can add the documentation link to the README or a dedicated Wiki section.
-  
-Would you like more specific examples or help refining any part of this?
+![ER Diagram](https://github.com/s566466div/GDP-Project-EduLearn-03/blob/main/final_submission/demo/images/updatedUsecaselayout.png)
