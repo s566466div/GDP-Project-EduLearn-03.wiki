@@ -120,7 +120,7 @@
 
 **Expected Output:** Student interacts with a logically organized course dashboard, facilitating easy navigation and access to course content.<br>
 
-**Course Dashboard **<br>
+**Course Dashboard**<br>
 
 ![Course Dashboard](https://github.com/s566466div/GDP-Project-EduLearn-03/blob/main/final_submission/technical/userdoc-screenshots/ud-15.jpg)<br>
 
@@ -164,6 +164,6 @@
 
 ![Overall Course and Enrollment Tracking](https://github.com/s566466div/GDP-Project-EduLearn-03/blob/main/final_submission/technical/userdoc-screenshots/ud-16.jpg)<br>
 
-**User case Diagram**
+**User cases Diagram**
 
 ![ER Diagram](https://github.com/s566466div/GDP-Project-EduLearn-03/blob/main/final_submission/demo/images/updatedUsecaselayout.png)
