@@ -67,8 +67,8 @@ The purpose of this test plan is to verify that the Edu Learn application meets 
 
 | Requirement | Test Case Description                                         | Test Type | Completed                              |
 |-------------|--------------------------------------------------------------|-----------|----------------------------------------|
-| FR 1.1      | Test the Registration Functionality with valid data          | Unit      | [Test Cases Spreadsheet](https://github.com/s566466div/GDP-Project-EduLearn-03/blob/main/final_submission/technical/Team%2003_SeedData.docx) |
-| FR 1.2      | Test the Registration Functionality with invalid email/password | Unit      | [Test Cases Spreadsheet](final_submission/technical/Testcases_Team-03_EduLearn.xlsx) |
+| FR 1.1      | Test the Registration Functionality with valid data          | Unit      | [Test Cases Spreadsheet](https://github.com/s566466div/GDP-Project-EduLearn-03/blob/main/final_submission/technical/Testcases_Team-03_EduLearn.xlsx) |
+| FR 1.2      | Test the Registration Functionality with invalid email/password | Unit      | [Test Cases Spreadsheet](https://github.com/s566466div/GDP-Project-EduLearn-03/blob/main/final_submission/technical/Testcases_Team-03_EduLearn.xlsx) |
 | FR 1.3      | Test the Registration Functionality with all fields empty    | Unit | [Test Cases Spreadsheet](final_submission/technical/Testcases_Team-03_EduLearn.xlsx) |
 #### Login 
 
