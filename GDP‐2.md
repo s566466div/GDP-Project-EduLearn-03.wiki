@@ -12,3 +12,4 @@
 |**Week 10-Iteration Plan:** [Week 10-Iteration Plan Page](https://github.com/s566466div/GDP-Project-EduLearn-03/wiki/Week--10:-Iteration-Plan)|
 |**Test - Plan:** [Test Plan](https://github.com/s566466div/GDP-Project-EduLearn-03/wiki/Test-Plan)|
 |**User Documentation:** [User Documentation](https://github.com/s566466div/GDP-Project-EduLearn-03/wiki/User-Documentation)|
+|**Deployment Documentation:** [Deployment Documentation]https://github.com/s566466div/GDP-Project-EduLearn-03/wiki/Deployment-Documentation)|
