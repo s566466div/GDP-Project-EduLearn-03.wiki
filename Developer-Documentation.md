@@ -1,6 +1,6 @@
-Tools and Services Used
-Node.js & npm: For managing packages and running scripts related to the frontend and backend.
-React: For developing the frontend UI.
-Spring Boot: As the backend framework handling REST API requests and business logic.
-SQL Database: For storing user and course-related data.
-Playwright: For end-to-end testing of the user interface and interactions.
+**Tools and Services Used**
+*Node.js & npm*: For managing packages and running scripts related to the frontend and backend.<br>
+*React*: For developing the frontend UI.<br>
+*Spring Boot*: As the backend framework handling REST API requests and business logic.<br>
+*SQL Database*: For storing user and course-related data.<br>
+*Playwright*: For end-to-end testing of the user interface and interactions.<br>
