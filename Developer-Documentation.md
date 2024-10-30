@@ -29,9 +29,9 @@ Playwright installed globally for testing<br><br>
 7) Install and configure the sql database
 8) Run the spring boot application.
 9) Perform the End to End Tests by using Playwright in the frondend<br>
-Install the playwright : 
+Install the playwright :<br>
 **npx playwright install**<br>
-Perform the testing: 
+Perform the testing:<br>
 **npx playwright test**
 
 **To support third-party services and optional features like video streaming, provide guidance on modifying environment configurations so developers can substitute their own credentials and API endpoints. We need to**<br>
