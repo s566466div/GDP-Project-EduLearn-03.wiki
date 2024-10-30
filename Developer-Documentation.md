@@ -13,6 +13,14 @@ Java Development Kit (JDK) (version 11 or later) for Spring Boot<br>
 SQL Database (MySQL or PostgreSQL)<br>
 IDE (like example : Visual Studio Code, IntelliJ, Eclipse)<br>
 Playwright installed globally for testing<br><br>
+
 **Steps for setting up the development environment**<br>
-1) Clone the Repository in local
+1) Clone the Repository in local<br>
+2) Setting up the front end code (React)<br>
+3) Install all the dependencies
+4) Start the local server. <br>
+5) Setting up the backend code(Springboot)<br.
+6) Run the spring boot application<br>
+7) Test the backend and frontend code<br>
+
 
