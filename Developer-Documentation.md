@@ -23,7 +23,7 @@ Playwright installed globally for testing<br><br>
 6) Run the spring boot application<br>
 7) Test the backend and frontend code<br>
 
-** Any Configuration Changes for New Developers**
+**Any Configuration Changes for New Developers**<br>
 1) Updating the application.properties file with their SQL database credentials.<br>
 2) Updating the .env file in the frontend folder with the correct API URLs or any service keys (such as for video streaming).<br>
 3) For any optional features like video streaming, developers should configure service keys or API endpoints in relevant service classes in Spring Boot or environment variables.
