@@ -19,14 +19,20 @@ Playwright installed globally for testing<br><br>
 2) Setting up the front end code (React)<br>
 3) Install all the dependencies
 4) Start the local server. <br>
-5) Setting up the backend code(Springboot)<br.
+5) Setting up the backend code(Springboot)<br>.
+6) Install all the dependencies.
+        npm install -g npm@10.7.0
+        npm install
+        npm run start
+7) Install and configure the sql database
 6) Run the spring boot application<br>
-7) Test the backend and frontend code<br>
+7) **Performing End to End Tests by using Playwright in the frondend**<br>
+Install the playwright : npx playwright install
+Perform the testing: npx playwright test
 
 **Any Configuration Changes for New Developers**<br>
 1) Updating the application.properties file with their SQL database credentials.<br>
-2) Updating the .env file in the frontend folder with the correct API URLs or any service keys (such as for video streaming).<br>
-3) For any optional features like video streaming, developers should configure service keys or API endpoints in relevant service classes in Spring Boot or environment variables.
+2) For any optional features like video streaming, developers should configure service keys or API endpoints in relevant service classes in Spring Boot or environment variables.
 
 
 
