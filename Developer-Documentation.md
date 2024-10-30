@@ -11,7 +11,7 @@
 Node.js (version 14 or later) and npm<br>
 Java Development Kit (JDK) (version 11 or later) for Spring Boot<br>
 SQL Database (MySQL or PostgreSQL)<br>
-IDE (like example : Visual Studio Code, IntelliJ, Eclipse)<br>
+IDE (like : Visual Studio Code)<br>
 Playwright installed globally for testing<br><br>
 
 **Steps for setting up the development environment**<br>
