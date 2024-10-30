@@ -1,10 +1,12 @@
+To write a developer-friendly setup and documentation for the Edu Learn Project, Here is the step-by-step guidance
+
 **Tools and Services Used**<br>
 <br>
 **Node.js & npm**: For managing packages and running scripts related to the frontend and backend.<br>
 **React**: For developing the frontend UI.<br>
 **Spring Boot**: As the backend framework handling REST API requests and business logic.<br>
 **SQL Database**: For storing user and course-related data.<br>
-**Playwright**: For end-to-end testing of the user interface and interactions.<br>
+**Playwright**: A testing framework used for end-to-end testing of the user interface and interactions.<br>
 <br>
 **Directions to set up a development environment**<br><br>
 **Prerequisites**<br>
@@ -30,9 +32,10 @@ Playwright installed globally for testing<br><br>
 Install the playwright : **npx playwright install**<br>
 Perform the testing: **npx playwright test**
 
-**Any Configuration Changes for New Developers**<br>
-1) Updating the application.properties file with their SQL database credentials.<br>
-2) For any optional features like video streaming, developers should configure service keys or API endpoints in relevant service classes in Spring Boot or environment variables.
+**To support third-party services and optional features like video streaming, provide guidance on modifying environment configurations so developers can substitute their own credentials and API endpoints. We need to**<br>
+Add Environment Variables for Third-Party Services : Open the application.properties file in the backend’s src/main/resources directory.<br>
+Set up the System environment variables<br>
+Update the Service Classes to use the environment variables.<br>
 
 
 
