@@ -25,9 +25,9 @@ Playwright installed globally for testing<br><br>
         npm install
         npm run start
 7) Install and configure the sql database
-6) Run the spring boot application.
-7) **Performing End to End Tests by using Playwright in the frondend**<br>
-Install the playwright : npx playwright install
+8) Run the spring boot application.
+9) **Performing End to End Tests by using Playwright in the frondend**<br>
+Install the playwright : npx playwright install<br>
 Perform the testing: npx playwright test
 
 **Any Configuration Changes for New Developers**<br>
