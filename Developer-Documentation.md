@@ -20,7 +20,7 @@ Playwright installed globally for testing<br><br>
 3) Install all the dependencies
 4) Start the local server. <br>
 5) Setting up the backend code(Springboot).
-6) Install all the dependencies.<br>
+6) Install all the dependencies.<br><br>
         npm install -g npm@10.7.0<br>
         npm install<br>
         npm run start<br>
