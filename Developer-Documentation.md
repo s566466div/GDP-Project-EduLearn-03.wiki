@@ -6,7 +6,7 @@
 **SQL Database**: For storing user and course-related data.<br>
 **Playwright**: For end-to-end testing of the user interface and interactions.<br>
 <br>
-**Directions to set up a development environment**<br>
+**Directions to set up a development environment**<br><br>
 **Prerequisites**<br>
 Node.js (version 14 or later) and npm<br>
 Java Development Kit (JDK) (version 11 or later) for Spring Boot<br>
