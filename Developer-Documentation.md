@@ -20,15 +20,15 @@ Playwright installed globally for testing<br><br>
 3) Install all the dependencies
 4) Start the local server. <br>
 5) Setting up the backend code(Springboot).
-6) Install all the dependencies.<br><br>
-        npm install -g npm@10.7.0<br>
-        npm install<br>
-        npm run start<br>
+6) Install all the dependencies.<br>
+        **npm install -g npm@10.7.0**<br>
+        **npm install**<br>
+        **npm run start**<br>
 7) Install and configure the sql database
 8) Run the spring boot application.
 9) **Performing End to End Tests by using Playwright in the frondend**<br>
-Install the playwright : npx playwright install<br>
-Perform the testing: npx playwright test
+Install the playwright : **npx playwright install**<br>
+Perform the testing: **npx playwright test**
 
 **Any Configuration Changes for New Developers**<br>
 1) Updating the application.properties file with their SQL database credentials.<br>
