@@ -25,8 +25,19 @@ Deploying a Spring Boot web application that integrates with Node.js, along with
 - Create a Render Account: Go to Render.com and create an account.
 - Create a New Web Service: Click on the “New” button and select “Web Service”.
 - Connect your GitHub repository.
-- Configure Your Service
- Name Your Service: Provide a name for your service.
+- Configure Your Service:<br>
+**Name **Your Service: Provide a name for your service.<br>
+**Branch:** Select the branch you want to deploy from (usually main or master).<br>
+**Environment: **Choose “Node” as the environment.<br>
+**Build Command:** Specify a build command if necessary (e.g., npm install).<br>
+**Start Command:** Define the start command to run your application (e.g., npm start).
+**Region: **Choose the preferred region for your deployment.<br>
+- Deploy Your Application:<br>
+Click the “Create Web Service” button,Render will automatically build and deploy your application.<br>
+- Access Your Application:<br>
+Once deployed, Render will provide a URL to access your application.
+
+
 
 
 
