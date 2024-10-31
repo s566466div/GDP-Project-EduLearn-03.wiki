@@ -35,7 +35,8 @@ Deploying a Spring Boot web application that integrates with Node.js, along with
 - Deploying my Application:<br>
 Click the “Create Web Service” button, Render will automatically build and deploy EduLearn application.<br>
 - Access our Application:<br>
-Once deployed, Render will provide a URL to access your application.-
+Once deployed, Render will provide a URL to access your application:<br>
+https://gdp-project-edulearn-03.onrender.com/
 
 
 
