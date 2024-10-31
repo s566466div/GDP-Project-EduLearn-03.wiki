@@ -21,7 +21,14 @@ Deploying a Spring Boot web application that integrates with Node.js, along with
 - Domain name (if needed) and DNS configuration.
 - Firewall rules to allow traffic on necessary ports (e.g., 8080 for Spring Boot).<br>
 
-### Steps to Deploy the Code to Production
+### Steps to Deploy the Code to Production<br>
+- Create a Render Account: Go to Render.com and create an account.
+- Create a New Web Service: Click on the “New” button and select “Web Service”.
+- Connect your GitHub repository.
+- Configure Your Service
+ Name Your Service: Provide a name for your service.
+
+
 
 
 
