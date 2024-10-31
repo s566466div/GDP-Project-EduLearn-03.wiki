@@ -26,7 +26,7 @@ Deploying a Spring Boot web application that integrates with Node.js, along with
 - Create a New Web Service: Click on the “New” button and select “Web Service”.
 - Connect our GitHub repository.(GDP-Project-EduLearn-03)
 - Configure my Service:<br>
-**Name my Service:** Name of the service- EduLearn.<br>
+**Name the Service:** Name of the service- EduLearn.<br>
 **Branch:** Select the branch to deploy from (usually main or master).<br>
 **Environment:** Choose “Node” as the environment.<br>
 **Build Command:** Specify a build command if necessary (e.g., npm install).<br>
