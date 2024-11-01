@@ -31,7 +31,7 @@ Create a `.env` file in both the frontend and backend directories (if applicable
 
 **Frontend `.env`:**
 ```bash
-REACT_APP_API_URL=http://localhost:8080/api
+REACT_APP_API_URL=http://localhost:5050/api
 ```
 
 **Backend `.env`:**
