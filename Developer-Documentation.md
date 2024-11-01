@@ -1,50 +1,95 @@
-To write a developer-friendly setup and documentation for the Edu Learn Project, Here is the step-by-step guidance
 
-**Tools and Services Used**<br>
-<br>
-**Node.js & npm**: For managing packages and running scripts related to the frontend and backend.<br>
-**React**: For developing the frontend UI.<br>
-**Spring Boot**: As the backend framework handling REST API requests and business logic.<br>
-**SQL Database**: For storing user and course-related data.<br>
-**Playwright**: A testing framework used for end-to-end testing of the user interface and interactions.<br>
-<br>
-**Directions to set up a development environment**<br><br>
-**Prerequisites**<br>
-Node.js (version 14 or later) and npm<br>
-Java Development Kit (JDK) (version 11 or later) for Spring Boot<br>
-SQL Database (MySQL or PostgreSQL)<br>
-IDE (like : Visual Studio Code)<br>
-Playwright installed globally for testing<br><br>
+# Project Setup and Developer Documentation
 
-**Steps for setting up the development environment**<br>
-1) Clone the Repository in local<br>
-2) Setting up the front end code (React)<br>
-3) Configure the environment variables by creating .env file and adding the API URL where frontend will get connected to backend API
-4) Install all the dependencies by running the below commands<br>
-        **npm install -g npm@10.7.0**<br>
-        **npm install**<br>
-        **npm run start**<br>
-5) Setting up the backend code(Springboot).<br>
-6) Install and configure the SQL database credentials in the application.properties file, which is located in the backend directory(src/main/resources).<br>
-7) Perform the End to End Tests by using Playwright in the frondend<br>
-Install the playwright :<br>
-**npx playwright install**<br>
-Perform the testing:<br>
-**npx playwright test**<br>
+## 1. Tools/Services Used
+Below is a list of all tools, libraries, and services required for the project, along with a brief description of their purpose:
 
-**Directions to Run the Code for Testing**<br>
--->Start the Backend server by running the java file<br>
--->Backend Server will start running at **http://localhost:5050/**<br>
--->Start the frond end server by using the command<br>
-           **npm run start**<br>
--->Frond end server will start running at **http://localhost:3000/**<br>
--->End-to-End Tests using Playwright:<br>
-       **npx playwright test**
+- **Node.js and npm**: Used for managing dependencies and running the application.
+- **React**: JavaScript library for building the frontend user interface.
+- **Spring Boot**: Java-based framework for building the backend API.
+- **SQL Database**: Used for data persistence; currently configured for MySQL.
+- **Playwright**: Framework for testing the application’s frontend functionality.
 
-**To support third-party services and optional features like video streaming, provide guidance on modifying environment configurations so developers can substitute their own credentials and API endpoints. We need to**<br>
-Add Environment Variables for Third-Party Services : Open the application.properties file in the backend’s src/main/resources directory.<br>
-Set up the System environment variables<br>
-Update the Service Classes to use the environment variables.<br>
+## 2. Directions to Set Up a Development Environment
+Follow these steps to set up the environment from scratch:
 
+### 1. Install Prerequisites
+Install the following prerequisites:
+- **Node.js (version X.X.X)**: [Node.js download link](https://nodejs.org/)
+- **Java (JDK 17 or later)** for Spring Boot: [Java download link](https://www.oracle.com/java/technologies/javase-downloads.html)
+- **MySQL (version X.X)** or another SQL database: [MySQL download link](https://dev.mysql.com/downloads/)
 
+### 2. Clone the Project Repository
+Clone the project repository and navigate to the project folder:
+```bash
+git clone <repository-url>
+cd <project-folder>
+```
+
+### 3. Configure Environment Variables
+Create a `.env` file in both the frontend and backend directories (if applicable). Use the following examples for guidance:
+
+**Frontend `.env`:**
+```bash
+REACT_APP_API_URL=http://localhost:8080/api
+```
+
+**Backend `.env`:**
+```makefile
+DB_URL=jdbc:mysql://localhost:3306/db_name
+DB_USER=root
+DB_PASSWORD=yourpassword
+```
+
+### 4. Install Dependencies
+Install the required dependencies for both the frontend and backend.
+
+- For the frontend:
+    ```bash
+    cd frontend
+    npm install
+    ```
+
+- For the backend:
+    ```bash
+    cd backend
+    ./mvnw install
+    ```
+
+## 3. Directions to Run the Code for Testing
+Follow these instructions to run the application and set up testing.
+
+### 1. Start the Backend
+Navigate to the backend directory and start the server:
+```bash
+cd backend
+./mvnw spring-boot:run
+```
+
+### 2. Start the Frontend
+Navigate to the frontend directory and start the application:
+```bash
+cd frontend
+npm start
+```
+
+### 3. Running Tests
+To run the tests for both the frontend and backend, follow the steps below.
+
+- **Frontend Tests** (using Playwright):
+    ```bash
+    cd frontend
+    npx playwright test
+    ```
+
+- **Backend Tests**:
+    ```bash
+    cd backend
+    ./mvnw test
+    ```
+
+## 4. Instructions for Using Developer Accounts
+If the project requires connecting to third-party services, configure the environment settings to use personal credentials.
+
+- **Database Configuration**: If using a hosted SQL database, update `DB_URL`, `DB_USER`, and `DB_PASSWORD` in the `.env` file with your database instance details.
 
