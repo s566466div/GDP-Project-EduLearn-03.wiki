@@ -17,7 +17,7 @@
 - Set up a database server (e.g., MySQL or any SQL database service compatible with Spring Boot) to store persistent data if your application requires it.
 
 **5. Build Tools**  
-- Use **Maven** or **Gradle** for building the Spring Boot backend.
+- Use **Maven** for building the Spring Boot backend.
 - If required, **Webpack** or similar tools can help build the frontend assets.
 
 **6. Networking**  
