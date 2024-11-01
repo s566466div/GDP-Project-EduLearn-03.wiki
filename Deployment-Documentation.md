@@ -1,49 +1,68 @@
-Deploying a Spring Boot web application that integrates with Node.js, along with HTML, CSS, and JavaScript, involves several key requirements and steps. Here’s a comprehensive overview:<br>
-### Requirements for Deploying the Code:<br>
-**1. Server Environment:**<br>
-- A server or cloud service that supports Java (for Spring Boot) and Node.js.<br>
-- Operating System (Linux, Windows, or macOS) depending on the deployment choice.<br>
 
-**2. Java Runtime Environment (JRE):**<br>
-- Install the appropriate JRE version compatible with your Spring Boot application.<br>
+**EduLearn Application Deployment Documentation**
 
-**3. Node.js and npm:**<br>
-- Ensure Node.js and npm are installed for serving frontend assets and any Node.js dependencies.<br>
+**Group Topic:** EduLearn Web Application  
+**Group Number:** Team 03  
+**Member Names:**
+- Divya Bathala
+- Vani Battu
+- Sri Latha Yadala
+- Lakshmi Manasa Gundala
+- Partha Sarathy Boda
 
-**4. Database:**<br>
-- Set up a database server (e.g., MySQL, PostgreSQL, MongoDB) if your application requires data persistence.<br>
+---
 
-**5. Build Tools:**<br>
-- Maven or Gradle for building the Spring Boot application.
-- Webpack or similar for building the Node.js frontend (if applicable).<br>
+### Requirements for Deploying the Code
 
-**6. Networking:**<br>
-- Domain name (if needed) and DNS configuration.
-- Firewall rules to allow traffic on necessary ports (e.g., 8080 for Spring Boot).<br>
+**1. Server Environment**  
+- A server that supports both Java (for Spring Boot) and Node.js, such as Render for hosting the EduLearn application.
 
-### Steps to Deploy the Code to Production<br>
-- Create a Render Account: Go to Render.com and create an account.
-- Create a New Web Service: Click on the “New” button and select “Web Service”.
-- Connect our GitHub repository.(GDP-Project-EduLearn-03)
-- Configure our Service:<br>
-**Name the Service:** Name of the service- EduLearn.<br>
-**Branch:** Select the branch to deploy from (usually main or master).<br>
-**Environment:** Choose “Node” as the environment.<br>
-**Build Command:** Specify a build command if necessary (e.g., npm install).<br>
-**Start Command:** Define the start command to run the EduLearn application (e.g., npm start).<br>
-**Region:** Choose the preferred region for the deployment.<br>
-- Deploying my Application:<br>
-Click the “Create Web Service” button, Render will automatically build and deploy EduLearn application.<br>
-- Access our Application:<br>
-Once deployed, Render will provide a URL to access our application:<br>
-Here is the URL to access EduLearn application:<br>
-https://gdp-project-edulearn-03.onrender.com/
+**2. Java Runtime Environment (JRE)**  
+- Ensure the appropriate JRE version is installed for running the Spring Boot backend.
 
+**3. Node.js and npm**  
+- Node.js and npm are required for managing frontend dependencies and running the frontend assets.
 
+**4. Database**  
+- Set up a database server (e.g., MySQL or any SQL database service compatible with Spring Boot) to store persistent data if your application requires it.
 
+**5. Build Tools**  
+- Use **Maven** or **Gradle** for building the Spring Boot backend.
+- If required, **Webpack** or similar tools can help build the frontend assets.
 
+**6. Networking**  
+- Set up DNS and domain configurations if using a custom domain.
+- Configure firewall rules to allow traffic on necessary ports (e.g., port 5050 for Spring Boot).
 
+---
 
+### Steps to Deploy the EduLearn Application on Render
 
+#### Step 1: Set Up Render Account
+1. Go to [Render.com](https://render.com) and create an account.
+2. Connect Render to your GitHub repository (`GDP-Project-EduLearn-03`).
 
+#### Step 2: Configure Web Service on Render
+1. **Create a New Web Service**  
+   - Click on **New** > **Web Service** to start the setup.
+2. **Service Configuration**  
+   - **Service Name**: Enter `EduLearn`.
+   - **Branch**: Choose the branch to deploy from (usually `main`).
+   - **Environment**: Select "Node" for frontend deployment and configure Java for backend deployment.
+   - **Build Command**: For Node.js, use `npm install` to install dependencies.
+   - **Start Command**: Use `npm start` or `node <app-file>.js` to start the Node.js frontend and `<your-spring-boot-start-command>` for the backend.
+   - **Region**: Choose a region close to your primary user base for optimal performance.
+
+#### Step 3: Deploy the Application
+- Click **Create Web Service**. Render will automatically build and deploy the EduLearn application based on the configurations set.
+
+#### Step 4: Access the Application
+- After deployment, Render will provide a URL to access the EduLearn application.  
+  **EduLearn Application URL**: [https://gdp-project-edulearn-03.onrender.com](https://gdp-project-edulearn-03.onrender.com)
+
+---
+
+### Additional Notes
+- **Environment Variables**: Set any required environment variables in Render’s settings, such as API URLs or database connection strings.
+- **Automatic Updates**: Changes pushed to the configured branch will automatically trigger a redeployment on Render, ensuring your application stays up-to-date.
 
