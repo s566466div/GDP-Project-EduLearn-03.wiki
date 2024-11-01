@@ -15,7 +15,7 @@ Follow these steps to set up the environment from scratch:
 
 ### 1. Install Prerequisites
 Install the following prerequisites:
-- **Node.js (version X.X.X)**: [Node.js download link](https://nodejs.org/)
+- **Node.js (version V23.1.0)**: [Node.js download link](https://nodejs.org/)
 - **Java (JDK 17 or later)** for Spring Boot: [Java download link](https://www.oracle.com/java/technologies/javase-downloads.html)
 - **MySQL (version X.X)** or another SQL database: [MySQL download link](https://dev.mysql.com/downloads/)
 
@@ -47,6 +47,7 @@ Install the required dependencies for both the frontend and backend.
 - For the frontend:
     ```bash
     cd frontend
+    npm install -g npm@10.7.0
     npm install
     ```
 
@@ -55,6 +56,12 @@ Install the required dependencies for both the frontend and backend.
     cd backend
     ./mvnw install
     ```
+- For Testing
+  ```bash
+     cd frontend
+    npm install @playwright/test --save-dev
+   ```
+
 
 ## 3. Directions to Run the Code for Testing
 Follow these instructions to run the application and set up testing.
@@ -70,7 +77,7 @@ cd backend
 Navigate to the frontend directory and start the application:
 ```bash
 cd frontend
-npm start
+ npm run start
 ```
 
 ### 3. Running Tests
