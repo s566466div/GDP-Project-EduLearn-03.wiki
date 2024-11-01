@@ -1,16 +1,6 @@
 
 **EduLearn Application Deployment Documentation**
 
-**Group Topic:** EduLearn Web Application  
-**Group Number:** Team 03  
-**Member Names:**
-- Divya Bathala
-- Vani Battu
-- Sri Latha Yadala
-- Lakshmi Manasa Gundala
-- Partha Sarathy Boda
-
----
 
 ### Requirements for Deploying the Code
 
@@ -36,33 +26,70 @@
 
 ---
 
+Here’s a streamlined version of your deployment instructions for the EduLearn application, with updated information on your backend, frontend, and database details:
+
+---
+
 ### Steps to Deploy the EduLearn Application on Render
 
 #### Step 1: Set Up Render Account
 1. Go to [Render.com](https://render.com) and create an account.
 2. Connect Render to your GitHub repository (`GDP-Project-EduLearn-03`).
 
-#### Step 2: Configure Web Service on Render
-1. **Create a New Web Service**  
-   - Click on **New** > **Web Service** to start the setup.
-2. **Service Configuration**  
-   - **Service Name**: Enter `EduLearn`.
-   - **Branch**: Choose the branch to deploy from (usually `main`).
-   - **Environment**: Select "Node" for frontend deployment and configure Java for backend deployment.
-   - **Build Command**: For Node.js, use `npm install` to install dependencies.
-   - **Start Command**: Use `npm start` or `node <app-file>.js` to start the Node.js frontend and `<your-spring-boot-start-command>` for the backend.
-   - **Region**: Choose a region close to your primary user base for optimal performance.
+#### Step 2: Configure Web Service on Render for EduLearn Project
 
-#### Step 3: Deploy the Application
-- Click **Create Web Service**. Render will automatically build and deploy the EduLearn application based on the configurations set.
+1. **Create a New Web Service**
+   - In your Render dashboard, click **New** > **Web Service** to start setting up your frontend and backend services.
 
-#### Step 4: Access the Application
-- After deployment, Render will provide a URL to access the EduLearn application.  
-  **EduLearn Application URL**: [https://gdp-project-edulearn-03.onrender.com](https://gdp-project-edulearn-03.onrender.com)
+2. **Service Configuration**
+   - **Frontend Service**:
+     - **Service Name**: Set as `EduLearn-Frontend`.
+     - **Branch**: Choose the branch to deploy from, typically `main`.
+     - **Environment**: Select **Node**.
+     - **Build Command**: Use `npm install`.
+     - **Start Command**: Use `npm start`.
+     - **URL**: Once deployed, your frontend will be accessible at `https://gdp-project-edulearn-03.onrender.com`.
+   
+   - **Backend Service**:
+     - **Service Name**: Set as `EduLearn-Backend`.
+     - **Branch**: Select `main`.
+     - **Environment**: Choose **Java** and set it to your preferred Java version.
+     - **Build Command**: Use `./mvnw clean install` if using Maven.
+     - **Start Command**: Use `java -jar target/<your-spring-boot-app-name>.jar`.
+     - **URL**: Your backend will be accessible at `https://edulearn-backend-el3y.onrender.com`.
+
+   - **Database Configuration**:
+     - **Database Name**: Set as `Edu-learn`.
+     - **Hostname**: `dpg-cshsemogph6c73ct0b1g-a`
+     - **Port**: 5432
+     - **Database Name**: `edu_learn`
+     - **Username**: `edu_learn_user`
+     - **Password**: `yr3aCqf11qvKwZ5V2WLRJA7sLgoJqxZM`
+     - **External Database URL**: `postgresql://edu_learn_user:yr3aCqf11qvKwZ5V2WLRJA7sLgoJqxZM@dpg-cshsemogph6c73ct0b1g-a.oregon-postgres.render.com/edu_learn`
+
+### Step 3: Deploy the Application
+- Click **Create Web Service** for both frontend and backend. Render will automatically build and deploy the services based on these configurations.
+
+### Step 4: Access the Application
+- After deployment, Render will provide unique URLs for accessing your frontend and backend:
+   - **Frontend URL**: `https://gdp-project-edulearn-03.onrender.com`
+   - **Backend URL**: `https://edulearn-backend-el3y.onrender.com`
 
 ---
 
 ### Additional Notes
-- **Environment Variables**: Set any required environment variables in Render’s settings, such as API URLs or database connection strings.
-- **Automatic Updates**: Changes pushed to the configured branch will automatically trigger a redeployment on Render, ensuring your application stays up-to-date.
+- **Environment Variables**:
+   - Set `REACT_APP_API_URL` in the frontend to point to your backend URL (`https://edulearn-backend-el3y.onrender.com/api`).
+   - Configure database-related variables such as `DB_HOST`, `DB_NAME`, `DB_USER`, and `DB_PASSWORD` for the backend.
+  
+- **Database Access**:
+   - Internal Database URL: `postgresql://edu_learn_user:yr3aCqf11qvKwZ5V2WLRJA7sLgoJqxZM@dpg-cshsemogph6c73ct0b1g-a/edu_learn`
+   - External Database URL: `postgresql://edu_learn_user:yr3aCqf11qvKwZ5V2WLRJA7sLgoJqxZM@dpg-cshsemogph6c73ct0b1g-a.oregon-postgres.render.com/edu_learn`
+   - Command to access the database via terminal:
+     ```
+     PGPASSWORD=yr3aCqf11qvKwZ5V2WLRJA7sLgoJqxZM psql -h dpg-cshsemogph6c73ct0b1g-a.oregon-postgres.render.com -U edu_learn_user edu_learn
+     ```
+
+- **Automatic Updates**:
+   - Any code pushed to the specified branch will trigger automatic redeployment, keeping your app current with new changes. 
 
