@@ -14,3 +14,4 @@
 |**User Documentation:** [User Documentation](https://github.com/s566466div/GDP-Project-EduLearn-03/wiki/User-Documentation)|
 |**Deployment Documentation:** [Deployment Documentation](https://github.com/s566466div/GDP-Project-EduLearn-03/wiki/Deployment-Documentation)|
 |**Developer Documentation:** [Developer Documentation](https://github.com/s566466div/GDP-Project-EduLearn-03/wiki/Developer-Documentation)|
+|**Burndown Checklist:** [Burndown Checklist](https://github.com/s566466div/GDP-Project-EduLearn-03/wiki/Burndown-Checklist)|
