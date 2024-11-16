@@ -9,7 +9,7 @@
 |                        | MUST-2             | User login authentication for Students and Instructors      | Fully functional and tested             | Verified via database and Postman tests  |
 |                        | MUST-3             | Course catalog with search and filtering                    | Fully functional and tested             | UI and functional testing completed      |
 |  | MUST-4             | Student course enrollment process                             | Fully functional and tested  | Manual testing; edge cases incomplete    |
-|                        | MUST-6             | User-friendly course dashboard design                       | Fully functional and tested      | Feedback from usability testing          |
+|                        | MUST-6             | User-friendly course dashboard design                       | Fully functional and tested      | Manual testing; edge cases incomplete         |
 | **Completed (Untestable)**  | MUST NOT-1         | Data privacy protection (no third-party sharing without consent) | Policy implemented but untestable       | Documentation review                     |
 |                        | MUST NOT-2         | Course materials alteration restricted to authorized users  | Policy implemented but untestable       | Role-based access review                 |
 | **Completed (Untested)** | MUST-5             | Enrolled students access to course materials                | Functional but not fully validated      | Basic access checks                      |
