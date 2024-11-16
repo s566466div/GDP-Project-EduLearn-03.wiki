@@ -8,11 +8,11 @@
 | **Completed (Completely tested and working)** | MUST-1             | User registration functionality for Students and Instructors | Fully functional and tested             | Verified via database and UI testing     |
 |                        | MUST-2             | User login authentication for Students and Instructors      | Fully functional and tested             | Verified via database and Postman tests  |
 |                        | MUST-3             | Course catalog with search and filtering                    | Fully functional and tested             | UI and functional testing completed      |
-|  | MUST-4             | Student course enrollment process                             | Fully functional and tested  | Manual testing; edge cases incomplete    |
-|                        | MUST-6             | User-friendly course dashboard design                       | Fully functional and tested      | Manual testing; edge cases incomplete         |
+|  **Completed(Has tests but needs more tests or fixes)** | MUST-4             | Student course enrollment process                             | Functional but needs additional tests  | Manual testing; edge cases incomplete    |
+|                        | MUST-6             | User-friendly course dashboard design                       | Functional but needs additional tests     | Manual testing; edge cases incomplete         |
 | **Completed (Untestable)**  | MUST NOT-1         | Data privacy protection (no third-party sharing without consent) | Policy implemented but untestable       | Documentation review                     |
 |                        | MUST NOT-2         | Course materials alteration restricted to authorized users  | Policy implemented but untestable       | Role-based access review                 |
-| **Completed (Untested)** | MUST-5             | Enrolled students access to course materials                | Functional but not fully validated      | Basic access checks                      |
+| **Completed (Untested)** | MUST-5             | Enrolled students access to course materials(study materials, video lectures, quizzes, assignments)               | Functional but not fully validated      | Basic access checks                      |
 |                        | MUST-7             | Student progress tracking                                   | Functional but untested                 | Pending thorough data flow validation    |
 | **Uncompleted**         | SHOULD-1           | Integration with video streaming services for lecture hosting | Not started                             | Planned integration with APIs            |
 |                        | SHOULD-2           | Encryption for user information and academic records         | Not started                             | Requires implementation                  |
